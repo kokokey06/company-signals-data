@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T22:33:14+09:00",
+  "generatedAt": "2026-11-30T05:46:53+09:00",
   "moves": [
     {
       "id": 1,
@@ -18,6 +18,57 @@
       "statusUpdatedAt": "2026-11-29",
       "linkedSignalId": null,
       "note": "同じ観測は2026-11-23にもTesla株急騰の要因と報じられた。正式な合意・条件の発表はなく観測段階の話であり、確定した事実ではない。初回収集は隔週スキャンAの前倒し実行（2026-11-29）で行った。"
+    },
+    {
+      "id": 2,
+      "companyId": 13,
+      "ticker": "AVGO",
+      "date": "2026-11-20",
+      "changePct": -12.19,
+      "headline": "TF Internationalの郭明錤氏が、Googleが2027年のTPU 8i（Broadcom設計分）の出荷を約100万個・約20%減らすとの未確認の業界調査を投稿し、Broadcom株が下落したと報じられた",
+      "basis": "analyst",
+      "sourceLabel": "StockMoguls（Kuo氏の業界調査と株価反応の解説、2026-11-25）",
+      "sourceUrl": "https://www.stockmoguls.com/2026/11/25/broadcom-is-down-37-from-its-peak-is-301-a-buying-opportunity-or-a-warning/",
+      "sourceDate": "2026-11-25",
+      "status": "unconfirmed",
+      "statusNote": "",
+      "statusUpdatedAt": "2026-11-30",
+      "linkedSignalId": null,
+      "note": "Google・Broadcom双方とも公式コメントはなく、発注変更は未確認の業界調査段階の話であり確定した事実ではない。グループBの値動き初回収集（スキャンB再実行、2026-11-30）で記録。同じ調査はAlphabet株のセンチメント悪化要因としても報じられたが、Alphabetの当日の値動きは閾値未満のため記録していない。"
+    },
+    {
+      "id": 3,
+      "companyId": 12,
+      "ticker": "MU",
+      "date": "2026-11-24",
+      "changePct": -11.01,
+      "headline": "BNP Paribas Exaneが「メモリ需給は2027年半ばに均衡に近づく」との見通しでMicronを格下げし目標株価を1,700ドルから775ドルへ引き下げ、Micron株が下落したと報じられた",
+      "basis": "analyst",
+      "sourceLabel": "EuropeSays（BNP Paribasの格下げ報道、2026-11-27ごろ）",
+      "sourceUrl": "https://www.europesays.com/france/117123/",
+      "sourceDate": "2026-11-27",
+      "status": "unconfirmed",
+      "statusNote": "",
+      "statusUpdatedAt": "2026-11-30",
+      "linkedSignalId": null,
+      "note": "要因はアナリストの将来需給見通し（推測）であり、Micron自身の公式発表ではない。下落は翌11-25も続いたと報じられた。グループBの値動き初回収集（スキャンB再実行、2026-11-30）で記録。"
+    },
+    {
+      "id": 4,
+      "companyId": 6,
+      "ticker": "SPCX",
+      "date": "2026-11-23",
+      "changePct": 4.35,
+      "headline": "TeslaとSpaceXの合体観測（両社が特別委員会を設置して全株式交換方式の合併を検討していると報じられた）が強まり、SpaceX株（SPCX）が上昇したと報じられた",
+      "basis": "report",
+      "sourceLabel": "Gotrade News（Investor's Business Dailyの市場報道を引用、2026-11-24）",
+      "sourceUrl": "https://www.heygotrade.com/en/news/tesla-tsla-stock-news-november-24-2026/",
+      "sourceDate": "2026-11-24",
+      "status": "unconfirmed",
+      "statusNote": "",
+      "statusUpdatedAt": "2026-11-30",
+      "linkedSignalId": null,
+      "note": "同じ合体観測でTesla株が上昇した件は台帳id 1（2026-11-27分）で記録済みで、こちらはSpaceX（SPCX）側の11-23の値動き。正式な合意・条件の発表はなく観測段階の話であり、確定した事実ではない。スキャンA残り分の再実行（2026-11-30）で記録。Amazonの11-27の上昇（+3.96%）はブラックフライデーの実績販売データが要因と報じられたため対象外、Appleは期間内に±3%以上の推測要因の値動きを確認できず。"
     }
   ]
 }
