@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T21:17:20+09:00",
+  "generatedAt": "2026-12-10T21:42:13+09:00",
   "companies": [
     {
       "id": 1,
@@ -2524,10 +2524,10 @@
     {
       "id": 14,
       "name": "Anthropic",
-      "ticker": null,
+      "ticker": "ANT",
       "officialSite": "https://www.anthropic.com",
       "careersSite": "https://www.anthropic.com/careers",
-      "notes": "AI注目企業として追加（2026-11-23 本人希望）。未上場のためティッカーなし。特許・求人で追う。",
+      "notes": "AI注目企業として追加（2026-11-23 本人希望）。2026-11-19にNasdaqへ「ANT」で上場（公募83ドル）。特許・求人で追う。値動き（moves）収集対象にも2026-12-10のコウ承認で次回スキャンBから含める。",
       "logo": "logos/anthropic.svg",
       "runs": [
         {
