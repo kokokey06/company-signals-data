@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T21:42:13+09:00",
+  "generatedAt": "2026-12-11T09:23:34+09:00",
   "companies": [
     {
       "id": 1,
@@ -2219,6 +2219,18 @@
       "logo": null,
       "runs": [
         {
+          "id": 42,
+          "periodStart": "2026-11-10",
+          "periodEnd": "2026-12-10",
+          "engine": "last30days v4.4.0 会社モード",
+          "jobsOpen": 3002,
+          "jobsNew": 1143,
+          "patentsPublished": 294,
+          "patentsGranted": 201,
+          "summary": "2026-11-10〜12-10 の Micron の米国特許（公開出願294件、登録201件、米国初公開153件。前回以降の初公開は72件）と、自社採用ボードの3,002件（期間内の掲載は1,143件以上、前回以降は503件）を走査した。本業外で目立ったのは、シリコンフォトニクスと光配線の開発職がまとまって出ていること（medium）と、NAND/NOR 上で LLM 推論を回し KVキャッシュも置く方式の出願（medium）だった。参考扱いは、工場への人型・四足ロボット導入を担う管理職と、3D メモリ内の論理演算の出願の2件。リチャードソンの HBM 設計職の大量募集、銅鑼の F16N 工場、M&A 統合職は、発表済みか本業、または具体名が無いため採用しなかった。 出典レポート：workspace/last30days-trial/micron-company-2026-12-11.md",
+          "caveats": "求人・特許は発表ではなく、製品化・事業化の決定を示すものではない。特許は約18か月前の出願を映し、求人の掲載日は Workday の相対表示から数えたので件数は下限（±1日のずれあり）。エンジンの求人レーンは過去の期間指定のため自動でスキップされ、求人はAPIで直接取得した。Yahoo Finance と、本文が取れなかった特許7件は判定不能。"
+        },
+        {
           "id": 24,
           "periodStart": "2026-10-31",
           "periodEnd": "2026-11-30",
@@ -2244,6 +2256,74 @@
         }
       ],
       "signals": [
+        {
+          "id": 139,
+          "runId": 42,
+          "kind": "job",
+          "title": "シリコンフォトニクスと光配線の開発職が3件（Photonics Integration Engineer JR118645 ほか）",
+          "detail": "先端パッケージ技術開発（APTD）チームが、自らの担当を『memory, storage, and photonics technologies』と書き、シリコンフォトニクスとヘテロジニアス統合の工程統合を『concept through manufacturing readiness』まで担う技術者をボイシで2件募集している（JR118645 は 2026-11-23、JR108443 は 11-02 掲載）。リチャードソンの Optical Interconnect Design Architect（JR113859）は、光インターポーザー、光メモリインターフェース、CPO を含む長期の光配線ロードマップを担う。3件とも前回未確認。ハイライト候補: b",
+          "implication": "電気信号でつなぐ HBM の先に、メモリを光でつなぐ技術を、自社の工程・パッケージ技術として持とうとしている可能性がある。Micron から光関連の発表は見つからなかった（検索した範囲で）。",
+          "verdict": "medium",
+          "highlight": false,
+          "sourceLabel": "Micron 採用ボード（Workday）：Photonics Integration Engineer（JR118645）",
+          "sourceUrl": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Photonics-Integration-Engineer---_JR118645",
+          "sourceDate": "2026-11-23",
+          "location": "Boise, ID, US / Richardson, TX, US",
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
+        {
+          "id": 140,
+          "runId": 42,
+          "kind": "patent",
+          "title": "NAND/NOR上でLLM推論を回し、KVキャッシュもフラッシュに置く特許出願",
+          "detail": "NAND/NOR メモリと制御器を持ち、制御器自身がフラッシュに置いた重みで推論して出力トークンを生成する。推論の途中で決まる重み（KVキャッシュ）は、フラッシュの別の領域に保存する。2026-12-03 公開（出願 2025-06-12、仮出願 2025-05-29）。ハイライト候補: c（境界）",
+          "implication": "メモリ装置が推論そのものを実行する、推論機能付きフラッシュを検討していた可能性がある。GPU の隣に NAND を置く構想は 2026-09 に報道済みだが、制御器が推論まで行う構成の報道は見つからなかった。",
+          "verdict": "medium",
+          "highlight": false,
+          "sourceLabel": "USPTO US20260387021",
+          "sourceUrl": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260387021",
+          "sourceDate": "2026-12-03",
+          "location": "Boise, ID, US",
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
+        {
+          "id": 141,
+          "runId": 42,
+          "kind": "job",
+          "title": "工場への人型・四足ロボット導入を担う管理職を募集（Emerging & Advanced Robotics）",
+          "detail": "製造拠点全体で、新しいロボットの世界戦略を担う管理職。担当は AMR/AGV、倉庫の自動化、ウェハー物流、四足ロボット、人型ロボット。2026-12-08 掲載。同時期に Industrial & Physical AI 部門のプロダクトオーナー職（JR118782、JR118234）も出ている。",
+          "implication": "メガファブの建設が続くなかで、工場の運用に人型・四足ロボットを試し、展開しようとしている可能性がある。Micron の自社工場への人型ロボット導入の報道は見つからなかった。工場の自動化自体は他社も進めており、基準の境目。",
+          "verdict": "reference",
+          "highlight": false,
+          "sourceLabel": "Micron 採用ボード（Workday）：JR118106",
+          "sourceUrl": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---North-Office/Sr-Manager-Emerging---Advanced-Robotics_JR118106",
+          "sourceDate": "2026-12-08",
+          "location": "Boise, ID, US（North Office）",
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
+        {
+          "id": 142,
+          "runId": 42,
+          "kind": "patent",
+          "title": "3Dメモリのアレイ内で論理演算を実行する特許出願（2件・1ファミリー）",
+          "detail": "複数の層にまたがるメモリセルを柱でつないだ抵抗変化型アレイで、含意演算や NOT 演算をメモリ内でまとめて実行する。2件は同じ優先日 2025-06-06 の1ファミリーとして数えた。2026-12-10 公開。",
+          "implication": "インメモリ計算の素子レベルの方式を、3D アレイで検討していた跡と読める。製品として思い浮かべにくく、PIM の特許の系譜もあるので参考扱い。",
+          "verdict": "reference",
+          "highlight": false,
+          "sourceLabel": "USPTO US20260398701",
+          "sourceUrl": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260398701",
+          "sourceDate": "2026-12-10",
+          "location": "Boise, ID, US",
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
         {
           "id": 42,
           "runId": 14,
@@ -2409,6 +2489,18 @@
       "logo": "logos/broadcom.svg",
       "runs": [
         {
+          "id": 41,
+          "periodStart": "2026-11-10",
+          "periodEnd": "2026-12-10",
+          "engine": "last30days v4.4.0 会社モード",
+          "jobsOpen": 541,
+          "jobsNew": 320,
+          "patentsPublished": 24,
+          "patentsGranted": 28,
+          "summary": "2026-11-10〜12-10、Broadcom（Avago／VMware 名義を含む）の米国特許は公開24件・登録28件（初公開19件、うち前回以降は5件）で、新規の特許シグナルは無かった。自社の採用ボード（Workday）は541件で、期間内の掲載は約320件（前回以降は約173件）。新しく見えたのは、InP レーザー工場（米ペンシルベニア州ブレイニグスビル、シンガポールの Senoko／Depot Road）でまとまって出ている求人（発表済みの能力3倍化と一致）と、マレーシア・ジトラでコード名の付いた光製品（Firefly 2／M2SISI／MRPG）の組立要員7件の2系統。先端パッケージング工場の統括職（R026235、既登録）は、ボードから消えていた。 出典レポート：workspace/last30days-trial/broadcom-company-2026-12-11.md",
+          "caveats": "求人は発表ではなく、特許は主に2025-04〜06の出願を映すもので、製品化・事業化の決定を示すものではない。期間内の求人件数は Workday の相対表示から換算した概数で、Reddit は HTTP 403 で判定不能だった。「報道なし」は今回の検索範囲での結果である。"
+        },
+        {
           "id": 23,
           "periodStart": "2026-10-31",
           "periodEnd": "2026-11-30",
@@ -2434,6 +2526,40 @@
         }
       ],
       "signals": [
+        {
+          "id": 137,
+          "runId": 41,
+          "kind": "job",
+          "title": "InP レーザー工場2拠点（米ペンシルベニア州ブレイニグスビル、シンガポールの Senoko／Depot Road）で、製造要員の求人がまとまって出ている",
+          "detail": "Optical Systems Division の InP ウェハー工場で求人の塊が出ている。ブレイニグスビルは26件（期間内25件、前回以降19件）で、工程エンジニア4件、Mfg Support Ops 10件、エッチング、マスク設計、保守など。R027868 は、この工場を、ハイパースケールデータセンター向けの InP レーザーと受光素子を24時間体制で量産する工場だと書いている。シンガポールでは、Senoko ウェハー工場の設備要員が7件（前回以降6件）出ていて、Depot Road 兼務の InP／GaAs リソグラフィ工程の求人もある。",
+          "implication": "2026-09 に CEO が語った、EML／CW／VCSEL レーザーと InP の生産能力を米国とシンガポールで前年比3倍超にする計画が、人員確保の段階に入っている可能性がある。ハイライト候補: 該当なし。",
+          "verdict": "announced",
+          "highlight": false,
+          "sourceLabel": "Broadcom 採用ボード（Workday）：Fab Process Engineer（R027868）ほか",
+          "sourceUrl": "https://broadcom.wd1.myworkdayjobs.com/External_Career/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Fab-Process-Engineer_R027868",
+          "sourceDate": "2026-12-03",
+          "location": "米国ペンシルベニア州ブレイニグスビル／シンガポール Senoko・Depot Road",
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
+        {
+          "id": 138,
+          "runId": 41,
+          "kind": "job",
+          "title": "マレーシア・ジトラで、コード名の付いた光製品（Firefly 2／M2SISI／MRPG）の組立・試験要員を7件同時に募集",
+          "detail": "2026-12-08〜09 に、Mfg Ops Support 1 が7件掲載された（勤務地は Malaysia-Jitra Remote Location）。本文は1行だけで、UV Gluing process for Firefly 2、CW Alignment／Soldering／Assembly Housing／Testing for M2SISI、Assembly for MRPG と、工程と製品名を名指ししている。ジトラは、前回までのスキャンで出てこなかった勤務地。",
+          "implication": "公表されていないコード名の光モジュール系製品について、委託先を含む新しい組立・試験ラインを立ち上げている（あるいは増員している）可能性がある。報道は見つからなかった。満たすのは「具体的」だけで、「後戻りしにくい」は弱いので参考扱いにした。ハイライト候補: a。",
+          "verdict": "reference",
+          "highlight": false,
+          "sourceLabel": "Broadcom 採用ボード（Workday）：Mfg Ops Support 1（R028245 ほか6件）",
+          "sourceUrl": "https://broadcom.wd1.myworkdayjobs.com/External_Career/job/Malaysia-Jitra-Remote-Location/Mfg-Ops-Support-1_R028245",
+          "sourceDate": "2026-12-09",
+          "location": "マレーシア・ケダ州ジトラ（Remote Location）",
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
         {
           "id": 38,
           "runId": 13,
