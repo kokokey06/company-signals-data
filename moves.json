@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T21:17:06+09:00",
+  "generatedAt": "2026-12-14T20:22:54+09:00",
   "moves": [
     {
       "id": 1,
@@ -13,9 +13,9 @@
       "sourceLabel": "Quantli（FT報道を引用した市場報道、2026-11-27）",
       "sourceUrl": "https://quantli.com/news/tesla-shares-jump-5-as-report-says-tesla-and-spacex-weigh-allstock-ju8s-2Hc60u604NcIzJcTw",
       "sourceDate": "2026-11-27",
-      "status": "unconfirmed",
-      "statusNote": "2026-12-07の続報確認：2026-12-03のTesla株主総会で取締役会会長が「合意には至っておらず、合意できる保証もない」と明言し、交渉継続中であることは確認できたが、正式な合意・条件の発表はないため unconfirmed のまま。",
-      "statusUpdatedAt": "2026-12-07",
+      "status": "denied",
+      "statusNote": "2026-12-14の続報確認：2026-12-07にTeslaとSpaceXの両社がForm 8-K／公式発表で合併協議の終了を公式に発表した（条件・評価額で合意できず、両社の特別委員会は解散）。合併観測そのものが公式に終了したため denied に更新する。Tesla株は発表当日の2026-12-07に-10.36%下落した（確定した公式発表が要因のため、その値動き自体は新規の値動き記録の対象外）。",
+      "statusUpdatedAt": "2026-12-14",
       "linkedSignalId": null,
       "note": "同じ観測は2026-11-23にもTesla株急騰の要因と報じられた。正式な合意・条件の発表はなく観測段階の話であり、確定した事実ではない。初回収集は隔週スキャンAの前倒し実行（2026-11-29）で行った。"
     },
@@ -64,9 +64,9 @@
       "sourceLabel": "Gotrade News（Investor's Business Dailyの市場報道を引用、2026-11-24）",
       "sourceUrl": "https://www.heygotrade.com/en/news/tesla-tsla-stock-news-november-24-2026/",
       "sourceDate": "2026-11-24",
-      "status": "unconfirmed",
-      "statusNote": "2026-12-07の続報確認：2026-12-03のTesla株主総会で取締役会会長が「合意には至っておらず、合意できる保証もない」と明言し、交渉継続中であることは確認できたが、正式な合意・条件の発表はないため unconfirmed のまま。",
-      "statusUpdatedAt": "2026-12-07",
+      "status": "denied",
+      "statusNote": "2026-12-14の続報確認：2026-12-07にTeslaとSpaceXの両社がForm 8-K／公式発表で合併協議の終了を公式に発表した（条件・評価額で合意できず、両社の特別委員会は解散）。合併観測そのものが公式に終了したため denied に更新する。Tesla株は発表当日の2026-12-07に-10.36%下落した（確定した公式発表が要因のため、その値動き自体は新規の値動き記録の対象外）。",
+      "statusUpdatedAt": "2026-12-14",
       "linkedSignalId": null,
       "note": "同じ合体観測でTesla株が上昇した件は台帳id 1（2026-11-27分）で記録済みで、こちらはSpaceX（SPCX）側の11-23の値動き。正式な合意・条件の発表はなく観測段階の話であり、確定した事実ではない。スキャンA残り分の再実行（2026-11-30）で記録。Amazonの11-27の上昇（+3.96%）はブラックフライデーの実績販売データが要因と報じられたため対象外、Appleは期間内に±3%以上の推測要因の値動きを確認できず。"
     },
@@ -98,9 +98,9 @@
       "sourceLabel": "FinanceFeeds（SPCX株の下落と合併交渉・ロックアップの解説、2026-12-05更新）",
       "sourceUrl": "https://financefeeds.com/spacex-spcx-stock-132-saturday-week-ahead-lock-up-expires-tuesday-bull-139-bear-126/",
       "sourceDate": "2026-12-05",
-      "status": "unconfirmed",
-      "statusNote": "",
-      "statusUpdatedAt": "2026-12-07",
+      "status": "denied",
+      "statusNote": "2026-12-14の続報確認：2026-12-07にTeslaとSpaceXの両社がForm 8-K／公式発表で合併協議の終了を公式に発表した（条件・評価額で合意できず、両社の特別委員会は解散）。合併観測そのものが公式に終了したため denied に更新する。Tesla株は発表当日の2026-12-07に-10.36%下落した（確定した公式発表が要因のため、その値動き自体は新規の値動き記録の対象外）。",
+      "statusUpdatedAt": "2026-12-14",
       "linkedSignalId": null,
       "note": "終値は132.01ドル（前日比-4.85%、Yahoo Financeデータとして同記事が記載）。合併は正式な合意・条件の発表がなく観測段階の話であり、確定した事実ではない。同じ合併観測の上昇分は台帳id 4（2026-11-23）で記録済み。グループA隔週スキャン（2026-12-07）で記録。"
     },
@@ -115,9 +115,9 @@
       "sourceLabel": "Antonio Leung Weekly（Substack、株主総会と合併観測の週次まとめ、2026-12-06ごろ）",
       "sourceUrl": "https://antonioleungweekly.substack.com/p/shareholders-vote-yes-the-merger",
       "sourceDate": "2026-12-06",
-      "status": "unconfirmed",
-      "statusNote": "",
-      "statusUpdatedAt": "2026-12-07",
+      "status": "denied",
+      "statusNote": "2026-12-14の続報確認：2026-12-07にTeslaとSpaceXの両社がForm 8-K／公式発表で合併協議の終了を公式に発表した（条件・評価額で合意できず、両社の特別委員会は解散）。合併観測そのものが公式に終了したため denied に更新する。Tesla株は発表当日の2026-12-07に-10.36%下落した（確定した公式発表が要因のため、その値動き自体は新規の値動き記録の対象外）。",
+      "statusUpdatedAt": "2026-12-14",
       "linkedSignalId": null,
       "note": "同記事はTesla株が2026-12-04に-3.3%（終値410.65ドル）と記載。同日はAI関連株全体の売りも重なった。合併は正式な合意・条件の発表がなく観測段階の話であり、確定した事実ではない。同じ合併観測の上昇分は台帳id 1（2026-11-27）で記録済み。グループA隔週スキャン（2026-12-07）で記録。"
     },
@@ -307,6 +307,57 @@
       "statusUpdatedAt": "2026-12-10",
       "linkedSignalId": null,
       "note": "終値457.89ドル、2026-06-02以来の最大の下げ。確定事実も混在する：同記事は12-08のブラッド・スミス社長のAI安全法制提言（公式発表）と欧州委員会によるAzureのDMAゲートキーパー指定（公式措置）も要因に挙げ、Seeking Alphaは下げをCleveland Researchノートに直接結びつけた。Metaは期間内に推測要因の±3%以上なし（12-07の+3.98%は公式発表主因）。グループB隔週スキャン（2026-12-10）で記録。"
+    },
+    {
+      "id": 19,
+      "companyId": 1,
+      "ticker": "AMD",
+      "date": "2026-12-07",
+      "changePct": -4.98,
+      "headline": "WSJのOpenAI売上高未確認報道への疑念が続き、NVIDIAのガバナンス問題や中国向け輸出への監視も重なってAI半導体株の売りが続き、AMD株が下落したと報じられた",
+      "basis": "report",
+      "sourceLabel": "Perplexity Finance（AMD株の値動き解説、2026-12-08分）",
+      "sourceUrl": "https://www.perplexity.ai/finance/AMD",
+      "sourceDate": "2026-12-08",
+      "status": "unconfirmed",
+      "statusNote": "",
+      "statusUpdatedAt": "2026-12-14",
+      "linkedSignalId": null,
+      "note": "終値428.69ドル（前日比-4.98%、Finnhubの価格データ）。要因の中心は台帳id 5と同じWSJの未確認報道への疑念の継続で、OpenAIはコメントしておらず確定した事実ではない。グループA隔週スキャン（2026-12-14）で記録。"
+    },
+    {
+      "id": 20,
+      "companyId": 1,
+      "ticker": "AMD",
+      "date": "2026-12-10",
+      "changePct": -6.94,
+      "headline": "NVIDIAが出資するNscaleがAnthropic向けデータセンタープロジェクトを一時停止したと報じられ、AIデータセンターへの資金調達への懸念が広がってAMD株が下落したと報じられた",
+      "basis": "report",
+      "sourceLabel": "Perplexity Finance（AMD株の値動き解説、2026-12-10分）",
+      "sourceUrl": "https://www.perplexity.ai/finance/AMD",
+      "sourceDate": "2026-12-10",
+      "status": "unconfirmed",
+      "statusNote": "",
+      "statusUpdatedAt": "2026-12-14",
+      "linkedSignalId": null,
+      "note": "終値407.45ドル（前日比-6.94%）。Nscaleの一時停止は報道段階でAMD自身の発表ではない。同日はFRBの利上げとCPIを受けた市場全体の売り（確定したマクロ要因）も重なっており、要因は混在する。グループA隔週スキャン（2026-12-14）で記録。"
+    },
+    {
+      "id": 21,
+      "companyId": 7,
+      "ticker": "TSLA",
+      "date": "2026-12-09",
+      "changePct": -4.3,
+      "headline": "BNP Paribas Exaneが合併プレミアムの剥落を理由にTeslaを格下げし、Morgan Stanleyが合併協議の再開にはSpaceXの評価がTeslaを大きく上回る必要があるとの見方を示し、Tesla株が下落したと報じられた",
+      "basis": "analyst",
+      "sourceLabel": "Digital Trading Lab（Tesla株の週次まとめ、2026-12-14）",
+      "sourceUrl": "https://digitaltradinglab.com/tesla-stock-down-15-6-in-december-after-spacex-merger/",
+      "sourceDate": "2026-12-14",
+      "status": "unconfirmed",
+      "statusNote": "",
+      "statusUpdatedAt": "2026-12-14",
+      "linkedSignalId": null,
+      "note": "終値349.02ドル（前日比-4.30%）。2026-12-07の合併協議終了の公式発表そのもの（確定事実）は対象外とし、その後のアナリストの評価・再開観測（推測）で動いた分を記録する。台帳id 1の合併観測の続報にあたる。グループA隔週スキャン（2026-12-14）で記録。"
     }
   ]
 }
