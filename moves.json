@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T20:22:54+09:00",
+  "generatedAt": "2026-12-17T20:50:46+09:00",
   "moves": [
     {
       "id": 1,
@@ -48,8 +48,8 @@
       "sourceUrl": "https://www.europesays.com/france/117123/",
       "sourceDate": "2026-11-27",
       "status": "unconfirmed",
-      "statusNote": "2026-12-10の続報確認：2026-12-07にBernsteinが近い時期感（DRAM価格は12か月以内にピーク）で格下げしたが、KB Securities・Goldman Sachs・RBCは反対の見通しで、公式な裏付けも否定もないため unconfirmed のまま。次の検証点は2026-12-17のMicron決算。",
-      "statusUpdatedAt": "2026-12-10",
+      "statusNote": "2026-12-10の続報確認：2026-12-07にBernsteinが近い時期感（DRAM価格は12か月以内にピーク）で格下げしたが、KB Securities・Goldman Sachs・RBCは反対の見通しで、公式な裏付けも否定もないため unconfirmed のまま。次の検証点は2026-12-17のMicron決算。2026-12-17の続報確認：検証点のMicron決算は米2026-12-17引け後の発表予定で、本スキャン時点では未発表のため判定は据え置く。2026-12-17にWells FargoがMicronをEqual-Weightへ格下げし目標株価を1,400ドルから860ドルへ引き下げ、需給ピークをめぐる見方の対立は継続している。2026-12-16の+7.88%はAppleとの約85億ドルのメモリ契約発表（確定事実）が要因のため対象外とした。",
+      "statusUpdatedAt": "2026-12-17",
       "linkedSignalId": null,
       "note": "要因はアナリストの将来需給見通し（推測）であり、Micron自身の公式発表ではない。下落は翌11-25も続いたと報じられた。グループBの値動き初回収集（スキャンB再実行、2026-11-30）で記録。"
     },
@@ -286,8 +286,8 @@
       "sourceUrl": "https://longbridge.com/en/news/308000498",
       "sourceDate": "2026-12-07",
       "status": "unconfirmed",
-      "statusNote": "",
-      "statusUpdatedAt": "2026-12-10",
+      "statusNote": "2026-12-17の続報確認：検証点だったMicron決算は米2026-12-17引け後の発表予定で、本スキャン時点では未発表のため unconfirmed のまま。同じ時期感の見方としてWells Fargoが2026-12-17にMicronをEqual-Weightへ格下げし目標株価を1,400ドルから860ドルへ引き下げた一方、Susquehanna・Rosenblatt等は強気を維持しており、公式な裏付けも否定もない。",
+      "statusUpdatedAt": "2026-12-17",
       "linkedSignalId": null,
       "note": "終値678.12ドル。Goldman格上げ（台帳id 12）の4日後で、メモリサイクルの長さに関するアナリスト間の対立がそのまま値動きになっている。台帳id 3のBNP見通しと同方向。2026-12-09の+11.11%はCHIPS法補助金に伴う自社株買い制限の満了という確定事実が主因のため対象外。グループB隔週スキャン（2026-12-10）で記録。"
     },
@@ -358,6 +358,40 @@
       "statusUpdatedAt": "2026-12-14",
       "linkedSignalId": null,
       "note": "終値349.02ドル（前日比-4.30%）。2026-12-07の合併協議終了の公式発表そのもの（確定事実）は対象外とし、その後のアナリストの評価・再開観測（推測）で動いた分を記録する。台帳id 1の合併観測の続報にあたる。グループA隔週スキャン（2026-12-14）で記録。"
+    },
+    {
+      "id": 22,
+      "companyId": 11,
+      "ticker": "NVDA",
+      "date": "2026-12-14",
+      "changePct": -3.07,
+      "headline": "Bank of Americaが競争圧力・顧客の資金調達リスク・経営と財務報告への監視強化を理由にNVIDIAの目標株価を280ドルから180ドルへ約36%引き下げ、Evercore ISIも目標を引き下げたと報じられ、NVIDIA株が下落した",
+      "basis": "analyst",
+      "sourceLabel": "DYAX（Yahoo Finance発の市場報道、2026-12-15）",
+      "sourceUrl": "https://dyax.io/en/news/yh-8ffd3db509107eea",
+      "sourceDate": "2026-12-15",
+      "status": "unconfirmed",
+      "statusNote": "",
+      "statusUpdatedAt": "2026-12-17",
+      "linkedSignalId": null,
+      "note": "終値123.62ドル（前日比-3.07%）。翌2026-12-15も目標引き下げの波が続き-3.56%下落した。目標引き下げはアナリストの見通しであり、NVIDIA自身の公式発表ではない。グループB隔週スキャン（2026-12-17）で記録。"
+    },
+    {
+      "id": 23,
+      "companyId": 9,
+      "ticker": "META",
+      "date": "2026-12-14",
+      "changePct": -4.03,
+      "headline": "Wells FargoがMetaの目標株価を995ドルから900ドルへ引き下げ（Overweightは維持）、週末のサービス障害や英CMAの暫定指示も重なってMeta株が下落したと報じられた",
+      "basis": "analyst",
+      "sourceLabel": "Street Journal（Magnificent 7 stocks news、2026-12-14）",
+      "sourceUrl": "https://streetjournal.si/mag7/2026-12-14",
+      "sourceDate": "2026-12-14",
+      "status": "unconfirmed",
+      "statusNote": "",
+      "statusUpdatedAt": "2026-12-17",
+      "linkedSignalId": null,
+      "note": "終値659.14ドル（前日比-4.03%）。英CMAの暫定指示と週末の障害は確定した出来事であり、目標引き下げ（アナリストの見方）と要因が混在する。グループB隔週スキャン（2026-12-17）で記録。"
     }
   ]
 }

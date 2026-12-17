@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T20:22:54+09:00",
+  "generatedAt": "2026-12-17T20:50:46+09:00",
   "companies": [
     {
       "id": 1,
@@ -1833,6 +1833,18 @@
       "logo": "logos/meta.svg",
       "runs": [
         {
+          "id": 52,
+          "periodStart": "2026-11-17",
+          "periodEnd": "2026-12-17",
+          "engine": "last30days v4.4.0（会社モード）",
+          "jobsOpen": null,
+          "jobsNew": null,
+          "patentsPublished": 36,
+          "patentsGranted": 26,
+          "summary": "シグナル1件（求人1・announced）。米国特許はMeta Platforms, Inc.とMeta Platforms Technologies, LLC合わせて出願公開36件・登録26件・米国初公開29件を走査し、前回（2026-12-10/11）以降の新規公開は大半がXR・スマートグラス本業の改良で、基準を満たす新規特許シグナルは0件。求人は自社サイトが自動収集を禁止し全件走査は判定不能で、集約サイト経由でMeta Robotics Studioのヒューマノイド向け電気系エンジニア求人（既報の動きの裏付け、announced）を1件抽出。出典レポート：workspace/last30days-trial/meta-company-2026-12-17.md",
+          "caveats": "求人は発表ではなく、特許公開は約18か月前の出願を映すもので、いずれも製品化・事業化の決定を意味しない。求人レーンは自社サイトの自動収集禁止により判定不能で件数はnull。「報道なし」は今回のWeb検索範囲での結果。X不使用。"
+        },
+        {
           "id": 38,
           "periodStart": "2026-11-10",
           "periodEnd": "2026-12-10",
@@ -1870,6 +1882,23 @@
         }
       ],
       "signals": [
+        {
+          "id": 162,
+          "runId": 52,
+          "kind": "job",
+          "title": "Meta Robotics Studioがヒューマノイドの電気系エンジニアを募集（複数世代を開発中と本文）",
+          "detail": "求人集約サイトfreehire掲載（2026-11-30、Redmond, WA）。本文はMeta Robotics Studioが『several robot generations in development』のヒューマノイドを開発中とし、電源・計算・知覚・アクチュエーション・安全・RFの各サブシステムをまたぐ電気系全体の担当者を募集。自社サイトの求人IDは確認できていない。",
+          "implication": "本業外のヒューマノイドロボットのハードウェアで複数世代を並行開発しており、継続投資を示唆しうる。ただし部門の存在、Fourierと共同の試作機Max、その第2世代、ARI買収は既に報道済みで、この求人は既知の動きの裏付けにとどまる。求人は採用・決定ではない。",
+          "verdict": "announced",
+          "highlight": false,
+          "sourceLabel": "freehire（求人集約サイト、Meta自社サイトではない）",
+          "sourceUrl": "https://freehire.me/jobs/electrical-engineer-robotics-hardware-meta-i45ijztu",
+          "sourceDate": "2026-11-30",
+          "location": "Redmond, WA, US",
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
         {
           "id": 120,
           "runId": 38,
@@ -1949,6 +1978,18 @@
       "notes": "AI注目株として追加（2026-11-23）。特許はGoogle LLC名義が多い。",
       "logo": "logos/alphabet.svg",
       "runs": [
+        {
+          "id": 55,
+          "periodStart": "2026-11-17",
+          "periodEnd": "2026-12-17",
+          "engine": "last30days v4.4.0 会社モード",
+          "jobsOpen": 2796,
+          "jobsNew": null,
+          "patentsPublished": 252,
+          "patentsGranted": 201,
+          "summary": "新規シグナル0件。米国特許（公開252件・登録201件・米国初公開170件）と公式採用サイト（掲載2,796件、500行を読んだ）を走査。前回（2026-12-10/11）以降に初めて見えた求人47件・特許の詳細エントリ5件を確認したが、基準を満たす新規シグナルは0件だった。出典レポート：workspace/last30days-trial/alphabet-company-2026-12-17.md",
+          "caveats": "求人は発表ではなく、Googleの採用サイトには掲載日が無いため新規件数は判定不能（null）。特許は約18か月前の出願を映す。前回以降に絞った特許件数と採用サイトのキーワード検索の一部は判定不能で、新規0件は読めた範囲での結果。X不使用。"
+        },
         {
           "id": 39,
           "periodStart": "2026-11-10",
@@ -2254,6 +2295,18 @@
       "logo": "logos/nvidia.svg",
       "runs": [
         {
+          "id": 50,
+          "periodStart": "2026-11-17",
+          "periodEnd": "2026-12-17",
+          "engine": "last30days v4.4.0 会社モード",
+          "jobsOpen": 2000,
+          "jobsNew": null,
+          "patentsPublished": 214,
+          "patentsGranted": 104,
+          "summary": "シグナル1件（特許1・reference）。前回（2026-12-10/11）以降に見えたものから、配信中の映像・音声を生成AIが利用者の除外条件に合わせてリアルタイムに差し替える出願 US20260408116（報道なし、ハイライト基準c弱）を抽出。求人ではダラスのサービス物流責任者や光学部品の調達責任者などが新しく出たが、既登録の動きと重なるか本業の範囲で、新規の求人シグナルは0件。出典レポート：workspace/last30days-trial/nvidia-company-2026-12-17.md",
+          "caveats": "求人は発表ではない。ボード2,000件中1,300件の部分読みで、掲載日が取れないため新規件数は判定不能（null）。特許は主に2025年5〜6月出願の内容を映す。「報道なし」は今回の検索範囲での結果。X不使用。"
+        },
+        {
           "id": 40,
           "periodStart": "2026-11-10",
           "periodEnd": "2026-12-10",
@@ -2291,6 +2344,23 @@
         }
       ],
       "signals": [
+        {
+          "id": 163,
+          "runId": 50,
+          "kind": "patent",
+          "title": "配信中の映像・音声を生成AIが利用者の除外条件に合わせてリアルタイムに差し替える特許出願",
+          "detail": "公開出願 US20260408116「CONTENT MODERATION FOR STREAMING PLATFORMS」（2026-12-17公開、2025-06-11出願）。視聴要求を受けると、除外条件をプロンプトにして生成AIモデルが配信内の該当部分を特定し、配信と並行して別の内容に置き換え、そのまま利用者の端末へ届ける方法。ハイライト候補: c（弱）。",
+          "implication": "配信事業者ではないNVIDIAが、視聴者ごとに中身を配信中に差し替える配信プラットフォーム側の機能を権利として押さえている。ペアレンタルフィルターや地域規制に合わせた差し替えなど、配信事業者向け製品の形が考えられる。メディア向け事業もあるため、らしくない度合いは中程度。出願の報道と該当する製品の発表は見つからなかった。出願は製品化の決定ではない。",
+          "verdict": "reference",
+          "highlight": false,
+          "sourceLabel": "USPTO 特許出願公開 US20260408116",
+          "sourceUrl": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260408116",
+          "sourceDate": "2026-12-17",
+          "location": "出願人 NVIDIA Corporation（米国 カリフォルニア州 サンタクララ）",
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
         {
           "id": 131,
           "runId": 40,
@@ -2609,6 +2679,18 @@
       "logo": null,
       "runs": [
         {
+          "id": 56,
+          "periodStart": "2026-11-17",
+          "periodEnd": "2026-12-17",
+          "engine": "last30days v4.4.0 会社モード",
+          "jobsOpen": null,
+          "jobsNew": null,
+          "patentsPublished": 280,
+          "patentsGranted": 164,
+          "summary": "シグナル1件（特許1・reference）。米国特許は公開280件・登録164件（うち初公開141件）。前回以降の初公開のうち、近赤外線での解析を遮る遮蔽層と改ざん検知を組み込んだ半導体アセンブリ US20260409092 を参考シグナルとして抽出。ハイライト候補なし。求人レーンは採用ボード（Workday）を読めず判定不能。出典レポート：workspace/last30days-trial/micron-company-2026-12-17.md",
+          "caveats": "求人の新規0件は採用ボードを読めなかった結果で、動きがないという意味ではない（判定不能）。特許は約18か月前の出願を映し製品化を意味しない。初公開141件のうち要約まで読めたのは10件だけ。X不使用。"
+        },
+        {
           "id": 42,
           "periodStart": "2026-11-10",
           "periodEnd": "2026-12-10",
@@ -2646,6 +2728,23 @@
         }
       ],
       "signals": [
+        {
+          "id": 165,
+          "runId": 56,
+          "kind": "patent",
+          "title": "近赤外線での解析を遮る遮蔽層と改ざん検知を組み込んだ半導体アセンブリの特許出願",
+          "detail": "公開出願 US20260409092「SEMICONDUCTOR DEVICE ASSEMBLY WITH SHIELDING LAYER AND TAMPERING DETECTION MECHANISM」（2026-12-17公開、2026-04-13出願、優先日2025-06-13、CPC H10W42/405・G06K19/07381）。シリコン基板は近赤外線を通すため裏面から回路をのぞき見られる。これを防ぐ遮蔽層を基板に設け、遮蔽層の改ざんを抵抗・容量・光学特性の変化から検知する半導体アセンブリ。報道と対応製品は見つからなかった。",
+          "implication": "物理的な攻撃への対策はスマートカードやセキュアエレメントの領域で、メモリ会社としてはやや異色。防衛向けや国内の信頼できる供給の文脈と合う可能性があるが、請求項は一般的な書き方で、特定の製品カテゴリまでは浮かばない。出願は製品化の決定ではない。",
+          "verdict": "reference",
+          "highlight": false,
+          "sourceLabel": "USPTO US20260409092",
+          "sourceUrl": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260409092",
+          "sourceDate": "2026-12-17",
+          "location": "Boise, ID, US",
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
         {
           "id": 139,
           "runId": 42,
@@ -2879,6 +2978,18 @@
       "logo": "logos/broadcom.svg",
       "runs": [
         {
+          "id": 54,
+          "periodStart": "2026-11-17",
+          "periodEnd": "2026-12-17",
+          "engine": "last30days v4.4.0 会社モード",
+          "jobsOpen": 536,
+          "jobsNew": null,
+          "patentsPublished": 18,
+          "patentsGranted": 20,
+          "summary": "新規シグナル0件。米国特許はGoogle Patentsで公開18件・登録20件を確認（Broadcom名義は0件、Avago／VMware名義中心）。前回以降の12-10公開3件は前回評価済み。採用ボード（Workday）は536件で、前回以降の新規で最も注目に値したのはシンガポールの光関連求人だったが基準には届かず採用しなかった。12-15登録・12-17公開分の特許は索引未収録で判定不能。出典レポート：workspace/last30days-trial/broadcom-company-2026-12-17.md",
+          "caveats": "求人は発表ではなく、特許は主に2025年前半の出願を映す。求人の期間内新規件数・特許の初公開件数・12-15／12-17分の特許は判定不能で、「動きが無い」ことを意味しない。特許件数はGoogle Patentsによる下限値。X不使用。"
+        },
+        {
           "id": 41,
           "periodStart": "2026-11-10",
           "periodEnd": "2026-12-10",
@@ -3047,6 +3158,18 @@
       "logo": "logos/anthropic.svg",
       "runs": [
         {
+          "id": 53,
+          "periodStart": "2026-11-17",
+          "periodEnd": "2026-12-17",
+          "engine": "last30days v4.4.0（会社モード）",
+          "jobsOpen": 719,
+          "jobsNew": 226,
+          "patentsPublished": 1,
+          "patentsGranted": 1,
+          "summary": "シグナル1件（求人1・medium）。Greenhouseボード719件（期間内新規226件）とUSPTO（Anthropic, PBC名義：公開1件・登録1件）を走査。2026-12-11掲載のライフサイエンス研究ラボのEHS（環境安全衛生）責任者職を抽出：ベイエリアのウェットラボがBSL-1/2で運用されていること、化学ラボと新しいラボ容量・複数拠点への拡大が計画されていることが本文から読める（ハイライト基準b弱め、感染症研究職・分子設計職と合わせた塊）。出典レポート：workspace/last30days-trial/anthropic-company-2026-12-17.md",
+          "caveats": "求人は募集中のポストで、ラボ拡大や事業化の発表ではない。特許は約18か月前の出願を映し、Anthropic, PBC名義の文書だけを数えている。X不使用。"
+        },
+        {
           "id": 36,
           "periodStart": "2026-11-10",
           "periodEnd": "2026-12-10",
@@ -3084,6 +3207,23 @@
         }
       ],
       "signals": [
+        {
+          "id": 161,
+          "runId": 53,
+          "kind": "job",
+          "title": "自社ライフサイエンス研究ラボの環境安全衛生（EHS）責任者を募集（化学ラボ・複数拠点への拡大計画）",
+          "detail": "EHS Lead: LifeScience R&D Labs（セキュリティ部門、2026-12-11掲載）。本文に「ベイエリアの分子生物学ラボをBSL-1/2で運用し、ヒト病原体は扱わない」「化学の研究と新しいラボの容量を計画している」とある。組換え・合成核酸、微生物・哺乳類細胞のバイオセーフティ、化学衛生、施設内バイオセーフティ委員会（IBC）の立ち上げ、NIHガイドラインへの準拠、ラボの設計・試運転・稼働判定でのEHS承認を担う。歓迎要件は「2つ目の都市・法域で新しいラボを開設した経験」。ラボの存在は2026年9月に報道済みだが、化学ラボや複数拠点への拡大計画は調べた範囲では未報道。ハイライト候補: b（弱め。感染症の研究職・分子設計職と合わせた塊。事業の大枠は発表済み）。",
+          "implication": "報道済みのウェットラボが、生物から化学へと手を広げ、拠点も増やす計画段階にある可能性がある。自前のIBCの立ち上げは、自社として長く物理的な研究を続ける体制づくりとも読める。化学ラボの場所・時期・規模、2つ目の拠点の都市は本文に出てこない。求人は採用・決定ではない。",
+          "verdict": "medium",
+          "highlight": false,
+          "sourceLabel": "Anthropic求人（Greenhouse、2026-12-11掲載）",
+          "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5508906008",
+          "sourceDate": "2026-12-11",
+          "location": "San Francisco, CA",
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
         {
           "id": 126,
           "runId": 36,
@@ -3266,6 +3406,18 @@
       "logo": "logos/microsoft.svg",
       "runs": [
         {
+          "id": 51,
+          "periodStart": "2026-11-17",
+          "periodEnd": "2026-12-17",
+          "engine": "last30days v4.4.0（会社モード）",
+          "jobsOpen": null,
+          "jobsNew": null,
+          "patentsPublished": 245,
+          "patentsGranted": 171,
+          "summary": "シグナル1件（特許1・announced）。米国特許は公開出願245件・登録171件（米国初公開174件）を走査。前回（2026-12-10/11）以降の新規として、量子コンピューター読み出し用の超伝導体・半導体接合サーキュレーターの特許 US20260408982（関連の増幅器2件を含む）を抽出したが、量子事業は発表済みのためannounced。求人レーンは取得できず判定不能。出典レポート：workspace/last30days-trial/microsoft-company-2026-12-17.md",
+          "caveats": "求人と特許は発表ではなく、特許は主に2025年4〜6月の出願を映す。求人は掲載総数・新規件数とも判定不能（null）。Xは指示どおり不使用。"
+        },
+        {
           "id": 37,
           "periodStart": "2026-11-10",
           "periodEnd": "2026-12-10",
@@ -3303,6 +3455,23 @@
         }
       ],
       "signals": [
+        {
+          "id": 164,
+          "runId": 51,
+          "kind": "patent",
+          "title": "量子読み出し用の超伝導体・半導体接合サーキュレーターの特許出願（US20260408982）",
+          "detail": "公開出願 US20260408982「CIRCULATORS WITH VOLTAGE-TUNABLE INDUCTORS FORMED USING SUPERCONDUCTOR-SEMICONDUCTOR JUNCTIONS」（2026-12-17公開、2025-06-04出願、優先日2025-04-04）。超伝導体・半導体接合の切り替えスイッチ2つを2本の遅延線でつなぎ、ゲート電圧で切り替えて量子デバイスとの信号を一方向に通すサーキュレーター。関連してKTWPA増幅器の出願（US20260407583）と量子系用の広帯域方向性増幅器の特許（US12833341）も同時期に公開・登録。",
+          "implication": "量子ビット本体だけでなく、極低温での読み出し回路の部品も自社設計で小さくまとめようとしていたことを示す。量子コンピューター開発（Majorana 1・2、2029年目標）は発表済みで、この出願の報道は見つからなかった。出願は製品化の決定ではない。",
+          "verdict": "announced",
+          "highlight": false,
+          "sourceLabel": "USPTO 公開出願 US20260408982",
+          "sourceUrl": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260408982",
+          "sourceDate": "2026-12-17",
+          "location": "米国特許出願（出願人 レドモンド）",
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
         {
           "id": 117,
           "runId": 37,
