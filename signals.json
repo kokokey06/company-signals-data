@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T20:50:46+09:00",
+  "generatedAt": "2026-12-21T20:27:24+09:00",
   "companies": [
     {
       "id": 1,
@@ -11,6 +11,18 @@
       "notes": "株価ウォッチ対象。last30days 会社モードの初回トライアル企業（2026-11-23）。",
       "logo": "logos/amd.svg",
       "runs": [
+        {
+          "id": 57,
+          "periodStart": "2026-11-21",
+          "periodEnd": "2026-12-21",
+          "engine": "last30days v4.4.0 会社モード",
+          "jobsOpen": null,
+          "jobsNew": null,
+          "patentsPublished": 30,
+          "patentsGranted": 35,
+          "summary": "新規シグナル0件。特許は米国初公開25件を精査し採用なし（音響減衰ダクトはAMD Design, LLC名義が確認できず前回と同じ理由で除外、HBMのPRAC回路は本業）。求人はエンジンがcareers.amd.com（Jibe）を検出できずWebFetchも接続断で0件＝判定不能で、前回拾えた求人レーンが今回は読めなかった。既登録の20260386919は再登録せず。",
+          "caveats": "求人は判定不能（求人サイトに接続できず取得できなかった。全件走査は権限制約：自前スクリプト実行が許可外）。エンジン自体は正規形で許可で弾かれず正常終了。求人は発表ではなく、特許は出願時点の内容。X不使用。出典レポート：workspace/last30days-trial/amd-company-2026-12-21.md"
+        },
         {
           "id": 49,
           "periodStart": "2026-11-14",
@@ -396,6 +408,18 @@
       "logo": null,
       "runs": [
         {
+          "id": 58,
+          "periodStart": "2026-11-21",
+          "periodEnd": "2026-12-21",
+          "engine": "last30days v4.4.0 会社モード",
+          "jobsOpen": null,
+          "jobsNew": null,
+          "patentsPublished": 89,
+          "patentsGranted": 44,
+          "summary": "新規シグナル0件。特許はNTT, Inc.名義で米国初公開85件のうち詳細12件を精査し、InP半導体・GNSS測位・光ファイバ等すべて本業または公表済み研究の範囲で採用なし。既登録の20260393842等5件は再登録せず。PHI LabのTFLN製造職の追加掲載（2026-12-11）は既登録クラスタへの追加のため新規に数えず。",
+          "caveats": "求人は判定不能（権限制約：自前スクリプト実行が許可外）：エンジンが対応ボードを検出できず、NTT Research採用ページもWebFetchで接続切断し本文0件。「求人シグナルなし」ではない。エンジン自体は正規形で許可で弾かれず正常終了。特許は出願時点の内容。X不使用。出典レポート：workspace/last30days-trial/ntt-company-2026-12-21.md"
+        },
+        {
           "id": 48,
           "periodStart": "2026-11-14",
           "periodEnd": "2026-12-14",
@@ -661,6 +685,18 @@
       "logo": "logos/rakuten.svg",
       "runs": [
         {
+          "id": 59,
+          "periodStart": "2026-11-21",
+          "periodEnd": "2026-12-21",
+          "engine": "last30days v4.4.0 会社モード",
+          "jobsOpen": null,
+          "jobsNew": null,
+          "patentsPublished": 20,
+          "patentsGranted": 15,
+          "summary": "新規シグナル0件。特許は米国初公開20件のうち本文12件を精査。前回から増えた2件（解約品質指数で網を自動調整する出願、SNS投稿で障害を検知する出願）もモバイル・サービス運用の本業内で採用なし。ドローン・衛星に関する出願はなし。求人は楽天モバイルWorkday指定で54件中1ページ目20件のタイトルだけ確認し新規なし。既登録のドローン基地局特許・政府資金R&D求人は再登録せず。",
+          "caveats": "求人は判定不能（権限制約：自前スクリプト実行が許可外）：ボード自動検出できず、指定再取得でも20件のタイトルだけ（本文0件、残り34件と他Workdayサイトは未走査）。「シグナルなし」ではなく判定不能を含む。エンジン自体は正規形で許可で弾かれず正常終了。特許は出願時点の検討内容。出典レポート：workspace/last30days-trial/rakuten-company-2026-12-21.md"
+        },
+        {
           "id": 44,
           "periodStart": "2026-11-14",
           "periodEnd": "2026-12-14",
@@ -756,6 +792,18 @@
       "logo": "logos/amazon.svg",
       "runs": [
         {
+          "id": 60,
+          "periodStart": "2026-11-21",
+          "periodEnd": "2026-12-21",
+          "engine": "last30days v4.4.0 会社モード",
+          "jobsOpen": 10000,
+          "jobsNew": 5902,
+          "patentsPublished": 10,
+          "patentsGranted": 115,
+          "summary": "新規シグナル1件（reference）：投影面までの距離を領域ごとに測りレンズのピントを高速に切り替えるプロジェクターの登録特許（Amazonは現在プロジェクター製品を販売していない）。求人の新規は0件。特許は米国初公開92件のうち本文12件を精査。既登録のFauna・RIVR・ケーブル敷設ロボット特許・Prime Air豪州求人等は再登録せず（Faunaの新しい職は既登録と同系統）。",
+          "caveats": "判定不能（権限制約：自前スクリプト実行が許可外）：求人の期間内全件キーワード走査はできず、エンジンが読んだ7,000行（時間切れで一部）と本文40件の範囲。特許も米国初公開92件のうち本文12件・タイトル30件で残り50件は未確認。エンジン自体は正規形で許可で弾かれず正常終了。求人は発表ではなく、特許は出願時点の内容。X不使用。出典レポート：workspace/last30days-trial/amazon-company-2026-12-21.md"
+        },
+        {
           "id": 47,
           "periodStart": "2026-11-14",
           "periodEnd": "2026-12-14",
@@ -805,6 +853,23 @@
         }
       ],
       "signals": [
+        {
+          "id": 166,
+          "runId": 60,
+          "kind": "patent",
+          "title": "投影面までの距離を領域ごとに測りレンズのピントを高速に切り替えるプロジェクターの登録特許（US 12833875）",
+          "detail": "登録特許 US12833875「Pixel and time-based focusing element for projector」（2026-12-15公開、2024-03出願、Amazon Technologies, Inc.）。ToFセンサーで投影面の領域ごとの距離を測り、各領域の画素位置と焦点位置を決め、領域を順番に表示しながら見る人が気づかない速さでレンズのピントを切り替えるプロジェクター装置。壁に斜めに投影するなど距離が場所ごとに違う面でも全体のピントを合わせる設計。この特許自体の報道は見つからなかったが、普通の面を画面に変えるAmazonのプロジェクター開発はReuters等で報道済みで、投影を使う子ども向け端末Glowも2021〜2022年に販売していた。",
+          "implication": "Amazonは現在プロジェクター製品を売っていないが、壁や天井などの普通の面を画面として使う家庭向け投影機器に2024年時点で取り組んでいた可能性がある。Echo／Fire TVの延長として置き場所を選ばない表示機器の方向を示唆する。出願は製品化の決定ではない。",
+          "verdict": "reference",
+          "highlight": false,
+          "sourceLabel": "USPTO登録特許 US12833875",
+          "sourceUrl": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12833875",
+          "sourceDate": "2026-12-15公開",
+          "location": null,
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
         {
           "id": 144,
           "runId": 47,
@@ -1038,6 +1103,18 @@
       "logo": "logos/spacex.svg",
       "runs": [
         {
+          "id": 61,
+          "periodStart": "2026-11-21",
+          "periodEnd": "2026-12-21",
+          "engine": "last30days v4.4.0 会社モード",
+          "jobsOpen": 3583,
+          "jobsNew": 1248,
+          "patentsPublished": 1,
+          "patentsGranted": 3,
+          "summary": "新規シグナル2件（いずれも求人クラスター、announced）：SouthavenのSpaceXSI発電所の技術管理職とデータセンター・発電所の騒音担当、 Bastropの将来のインゴット/ウエハー工場の運営管理職（セル工場から上流のインゴット・ウエハー製造まで自社化する方向）。特許は米国初公開0件でシグナルなし。既登録のGrok Build医療向け部隊等は再登録せず。",
+          "caveats": "判定不能（権限制約：自前スクリプト実行が許可外）：求人の全件走査はできず本文40件の範囲。特許の公開1件・登録3件の個別番号・タイトルは、エンジンが生データをフォルダ外へ保存し自前走査も許可外のため確認できず判定不能。エンジン自体は正規形で許可で弾かれず正常終了。求人は発表ではない。X不使用。出典レポート：workspace/last30days-trial/spacex-company-2026-12-21.md"
+        },
+        {
           "id": 46,
           "periodStart": "2026-11-14",
           "periodEnd": "2026-12-14",
@@ -1087,6 +1164,40 @@
         }
       ],
       "signals": [
+        {
+          "id": 167,
+          "runId": 61,
+          "kind": "job",
+          "title": "SouthavenのSpaceXSI発電所の技術管理職と、データセンター・発電所の騒音担当を募集",
+          "detail": "Manager, Engineering (Power Generation & Utilities)（2026-12-18掲載）ほか。SpaceXSIのSouthaven発電所（AIスパコン向けの重要インフラと本文に記載）の自動化・制御・電気系の設計・建設・試運転を率いる管理職と、Supercompute Power Generation - Memphis部署でデータセンターと発電所の騒音・振動の解析を担うAcoustic Engineer（2026-12-15掲載）。名前付きチーム「power generation」は21件・うち16件が期間内新規。Southavenの恒久発電所（タービン41基・約1.2GW）と騒音をめぐる住民訴訟は報道済みだが、音響エンジニアの採用そのものを報じた記事は見つからなかった。",
+          "implication": "ロケット・衛星の会社が、AIスパコン用に自前のガス火力発電所を恒久的に運用する技術管理体制を作っていることを示す、公表済み事業の続報。専任の音響エンジニアは騒音訴訟への技術対応を厚くする可能性もあるが、その目的は求人には書かれていない。求人は採用・決定ではない。",
+          "verdict": "announced",
+          "highlight": false,
+          "sourceLabel": "SpaceX求人（Greenhouse）：Manager, Engineering (Power Generation & Utilities)（ほか1件）",
+          "sourceUrl": "https://boards.greenhouse.io/spacex/jobs/8990454002?gh_jid=8990454002",
+          "sourceDate": "2026-12-18掲載（ほか2026-12-15）",
+          "location": "米国ミシシッピ州サウスヘイブン／テネシー州メンフィス",
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
+        {
+          "id": 168,
+          "runId": 61,
+          "kind": "job",
+          "title": "Bastropの「将来のインゴット/ウエハー工場」の運営管理職を募集（太陽電池の上流工程まで自社化）",
+          "detail": "Manager, Operations Engineering, Solar Ingot/Wafer & Cells (Starlink)（2026-12-14掲載、バストロップ）。本文は衛星群が「世界最大級の太陽電池セル製造施設と将来のインゴット/ウエハー工場」を必要としていると書き、太陽電池工場と将来のインゴット/ウエハー工場の両方の生産性能・物流・材料の流れ・工場レイアウト・生産能力を管理する役職。名前付きチーム「solar ingot/wafer & cells」は3件・すべて期間内新規。Musk氏がセル工場の隣にインゴット/ウエハー工場を作ると述べたことや10GW太陽電池工場の許可申請は報道済み。",
+          "implication": "既登録のセル工場の立ち上げからさらに上流のシリコンのインゴット引き上げとウエハー切断まで自社に取り込もうとしている可能性を示す、公表済み計画の続報。運営管理職を置く段階で構想から工場の立ち上げ準備へ進んでいると読める。求人は採用・決定ではない。",
+          "verdict": "announced",
+          "highlight": false,
+          "sourceLabel": "SpaceX求人（Greenhouse）：Manager, Operations Engineering, Solar Ingot/Wafer & Cells (Starlink)",
+          "sourceUrl": "https://boards.greenhouse.io/spacex/jobs/8981535002?gh_jid=8981535002",
+          "sourceDate": "2026-12-14掲載",
+          "location": "米国テキサス州バストロップ",
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
         {
           "id": 155,
           "runId": 46,
@@ -1422,6 +1533,18 @@
       "logo": "logos/tesla.svg",
       "runs": [
         {
+          "id": 62,
+          "periodStart": "2026-11-21",
+          "periodEnd": "2026-12-21",
+          "engine": "last30days v4.4.0 会社モード",
+          "jobsOpen": null,
+          "jobsNew": null,
+          "patentsPublished": 16,
+          "patentsGranted": 12,
+          "summary": "新規シグナル1件（特許、medium）：立ハゼ式金属屋根に太陽電池を一体化する屋根システムの出願（タイル型Solar Roof以外の屋根材へBIPVを広げる設計。この出願の報道なし）。米国初公開の特許10件を全件精査し、ロボットの電池ケース兼骨格の出願はOptimusの公表済み構成のため不採用。既登録のエアサス等3件は再登録せず。求人は4回連続で判定不能。",
+          "caveats": "求人は判定不能（権限制約：自前スクリプト実行が許可外。公式サイトHTTP 403）：エンジンが求人明細を出せず、WebFetchでもtesla.com/careers/searchが403。判定不能は4回連続で、権限があっても公式サイト自体が拒否する状態。特許は主に2025年出願分。X不使用。出典レポート：workspace/last30days-trial/tesla-company-2026-12-21.md"
+        },
+        {
           "id": 43,
           "periodStart": "2026-11-14",
           "periodEnd": "2026-12-14",
@@ -1471,6 +1594,23 @@
         }
       ],
       "signals": [
+        {
+          "id": 169,
+          "runId": 62,
+          "kind": "patent",
+          "title": "立ハゼ式金属屋根に太陽電池を一体化する屋根システムの特許出願（US 20260407555）",
+          "detail": "出願公開 US20260407555「BUILDING-INTEGRATED PHOTOVOLTAIC ROOFING SYSTEM FOR STANDING SEAM ROOFS」（2026-12-17公開、2025-06-02出願、Tesla, Inc.）。立ハゼ式の金属屋根に太陽電池を一体化する屋根システムで、第1クレームは屋根の桟に付けるクリップと、それにかぶせて配線を通す溝を作るカバーからなる。Teslaの屋根一体型太陽電池はタイル型のSolar Roofだけで、立ハゼ金属屋根向けのBIPVは出していない。この出願の報道も、立ハゼ向けBIPVの出荷・発表・リークも見つからなかった。なおSolar Roofの販売は2026年9月までに止まったと報じられており、出願はそれより前。",
+          "implication": "タイル以外の屋根材に屋根一体型太陽電池（BIPV）を広げる設計を2025年時点で検討していた可能性がある。ただしクレームはクリップとカバーの部品範囲にとどまり、Solar Roof販売終了後のためこの方向が続いているかは分からない。出願は製品化の決定ではない。",
+          "verdict": "medium",
+          "highlight": false,
+          "sourceLabel": "USPTO公開出願 US20260407555",
+          "sourceUrl": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260407555",
+          "sourceDate": "2026-12-17公開",
+          "location": null,
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
         {
           "id": 13,
           "runId": 5,
@@ -1533,6 +1673,18 @@
       "notes": "株価ウォッチ対象（AAPL）。2026-11-23夜に一度削除したが、本人の希望で同日再追加。",
       "logo": "logos/apple.svg",
       "runs": [
+        {
+          "id": 63,
+          "periodStart": "2026-11-21",
+          "periodEnd": "2026-12-21",
+          "engine": "last30days v4.4.0 会社モード",
+          "jobsOpen": null,
+          "jobsNew": null,
+          "patentsPublished": null,
+          "patentsGranted": null,
+          "summary": "新規シグナル0件（取得できなかったことによる0件）。エンジンを正規形で2回実行したが、どちらも外部通信が途中で切れ（IncompleteRead）、USPTO特許・jobs.apple.com求人とも0件でPatent DigestもJobs Digestも出なかった。報道で見えた特許候補5件（AirPodsステム操作、物探しウェアラブル等）はエンジンの走査対象に入っておらず原文照合もできていないため登録せず、次回照合候補としてレポートに残した。",
+          "caveats": "全レーン判定不能：特許・求人は通信障害（IncompleteRead／タイムアウト）で取得できず、0件は「動きがなかった」意味ではない。自前パース・全件走査は判定不能（権限制約：自前スクリプト実行が許可外）。エンジン自体は許可で弾かれていない。次回、通信が戻ったときに今回期間分を拾い直す必要がある。出典レポート：workspace/last30days-trial/apple-company-2026-12-21.md"
+        },
         {
           "id": 45,
           "periodStart": "2026-11-14",

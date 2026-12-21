@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T20:50:46+09:00",
+  "generatedAt": "2026-12-21T20:26:28+09:00",
   "moves": [
     {
       "id": 1,
@@ -392,6 +392,40 @@
       "statusUpdatedAt": "2026-12-17",
       "linkedSignalId": null,
       "note": "終値659.14ドル（前日比-4.03%）。英CMAの暫定指示と週末の障害は確定した出来事であり、目標引き下げ（アナリストの見方）と要因が混在する。グループB隔週スキャン（2026-12-17）で記録。"
+    },
+    {
+      "id": 24,
+      "companyId": 1,
+      "ticker": "AMD",
+      "date": "2026-12-16",
+      "changePct": 9.3,
+      "headline": "中国国営新華社が「トランプ大統領が習近平国家主席に、米国は中国へより多くの半導体を輸出する用意があると伝えた」と報じ（米側の確認なし、対象チップや規則変更の具体策なし）、輸出緩和への期待でAMD株が上昇したと報じられた",
+      "basis": "report",
+      "sourceLabel": "Webull（新華社の未確認報道とAMD株の上昇の解説、2026-12-16）",
+      "sourceUrl": "https://www.webull.com/news/16108937659761664",
+      "sourceDate": "2026-12-16",
+      "status": "unconfirmed",
+      "statusNote": "",
+      "statusUpdatedAt": "2026-12-21",
+      "linkedSignalId": null,
+      "note": "終値454.45ドル（前日比+9.30%）。米ホワイトハウス等の確認はなく、AMDの最新Instinctは対中輸出規制の対象のまま。政策変更の発表はなく確定した事実ではない。グループA隔週スキャン（2026-12-21）で記録。"
+    },
+    {
+      "id": 25,
+      "companyId": 1,
+      "ticker": "AMD",
+      "date": "2026-12-17",
+      "changePct": 11.6,
+      "headline": "新華社の対中半導体輸出に関する未確認報道への期待が続き、AMD株が2日連続で大きく上昇したと報じられた（米当局者は輸出政策に「変更なし」と述べたと報じられた）",
+      "basis": "report",
+      "sourceLabel": "FinanceFeeds（Dropstab掲載、2日で約22%上昇と中国輸出への期待の解説、2026-12-18更新）",
+      "sourceUrl": "https://news.dropstab.com/aggregator/yxjj2xp4-amd-stock-usd507-after-a-22-two-day-jump-on-china-chip-hopes",
+      "sourceDate": "2026-12-18",
+      "status": "unconfirmed",
+      "statusNote": "",
+      "statusUpdatedAt": "2026-12-21",
+      "linkedSignalId": null,
+      "note": "終値507.18ドル（前日比+11.60%）。台帳id 24と同じ新華社報道が要因で、2日合計で約22%上昇。新しい輸出ライセンスや政策変更の発表はなく、米当局者は「変更なし」と述べたと報じられており、確定した事実ではない。グループA隔週スキャン（2026-12-21）で記録。"
     }
   ]
 }
