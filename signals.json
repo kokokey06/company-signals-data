@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T20:27:24+09:00",
+  "generatedAt": "2026-12-24T20:28:00+09:00",
   "companies": [
     {
       "id": 1,
@@ -1985,6 +1985,18 @@
       "logo": "logos/meta.svg",
       "runs": [
         {
+          "id": 69,
+          "periodStart": "2026-11-24",
+          "periodEnd": "2026-12-24",
+          "engine": "last30days v4.4.0 会社モード",
+          "jobsOpen": null,
+          "jobsNew": null,
+          "patentsPublished": 39,
+          "patentsGranted": 26,
+          "summary": "シグナル1件（特許1・medium）。期間内の米国特許は出願公開39件・登録26件（Meta Platforms, Inc.とMeta Platforms Technologies, LLCの合算、米国初公開31件）を走査し、前回（2026-12-17）以降の新規として、スマートホームのカメラで汚れを検出して自律掃除機器を出動させる出願 US20260409478（本業外、ハイライト基準c）を抽出。求人はMeta公式サイトが自動収集を禁止しているため総数・新規件数とも判定不能。ロボティクス求人は既登録の動きと実質同じで報道済みのため新規にせず。出典レポート：workspace/last30days-trial/meta-company-2026-12-24.md",
+          "caveats": "求人は発表ではなく、特許は約18か月前の出願を映すもので、どちらも製品化・事業化の決定を意味しない。求人レーンは公式サイトの自動収集禁止と権限制約（自前スクリプト実行が許可外）により判定不能で、件数はnullとしている。X不使用。"
+        },
+        {
           "id": 52,
           "periodStart": "2026-11-17",
           "periodEnd": "2026-12-17",
@@ -2034,6 +2046,23 @@
         }
       ],
       "signals": [
+        {
+          "id": 170,
+          "runId": 69,
+          "kind": "patent",
+          "title": "スマートホームのカメラ映像で汚れを検出し、複数の自律掃除機器を出動・帰還させる制御（US 20260409478）",
+          "detail": "2026-12-24公開・2026-06-23出願（最先優先日2025-06-24）、CPC A47L11/4011、出願人 Meta Platforms Technologies, LLC。スマートホームにつながるカメラ映像から汚れを異常として検出して位置を特定し、片付けられる自律掃除機器に清掃させ、汚れが消えたらステーションへ戻す方法を請求。この出願の報道や、対応する製品・リーク報道は検索範囲で見つからなかった。ハイライト候補: c",
+          "implication": "SNS・広告・XRの本業から離れた家庭用ロボット／スマートホーム制御の領域で権利化を試みていることを示し、報道されている家庭用ヒューマノイド試作の方向と重なる可能性がある。製品化が決まったことは示さない。出願は製品化の決定ではない。",
+          "verdict": "medium",
+          "highlight": false,
+          "sourceLabel": "USPTO 出願公開 US 20260409478（Meta Platforms Technologies, LLC）",
+          "sourceUrl": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260409478",
+          "sourceDate": "2026-12-24",
+          "location": "Menlo Park, CA, US",
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
         {
           "id": 162,
           "runId": 52,
@@ -2131,6 +2160,18 @@
       "logo": "logos/alphabet.svg",
       "runs": [
         {
+          "id": 67,
+          "periodStart": "2026-11-24",
+          "periodEnd": "2026-12-24",
+          "engine": "last30days v4.4.0 会社モード",
+          "jobsOpen": 2485,
+          "jobsNew": null,
+          "patentsPublished": 236,
+          "patentsGranted": 202,
+          "summary": "シグナル1件（求人1・announced）。米国特許（公開236件・登録202件・米国初公開154件）と公式採用サイト（掲載2,485件のうち500行を読んだ）を走査。前回（2026-12-17）以降に初めて見えた求人46件と特許の詳細エントリ5件を確認し、基準を満たしたのはキャンベラのSovereign Cloud Delivery責任者の求人1件で、2025-12の国防省との契約で公表済みの動きの裏付け（announced）にとどまる。ARグラス関連の新しい特許は本業の延長で、本業外の新規シグナルとハイライト候補は無かった。出典レポート：workspace/last30days-trial/alphabet-company-2026-12-24.md",
+          "caveats": "求人は発表ではなく、Googleの採用サイトには掲載日が無いため新規件数は判定不能（null）。特許は約18か月前の出願を映す。権限制約（自前スクリプト実行が許可外）により、前回以降に絞った特許件数と採用サイトのキーワード検索は判定不能で、結果は読めた範囲に限られる。X不使用。"
+        },
+        {
           "id": 55,
           "periodStart": "2026-11-17",
           "periodEnd": "2026-12-17",
@@ -2180,6 +2221,23 @@
         }
       ],
       "signals": [
+        {
+          "id": 173,
+          "runId": 67,
+          "kind": "job",
+          "title": "Technical Program Director, Sovereign Cloud Delivery（キャンベラ）",
+          "detail": "オーストラリアの公共部門向けにGoogle Cloudのソブリンクラウドを展開・運用・拡大する責任者の求人。本文は『leading the deployment, orchestration, and scaling of Google Cloud's sovereign cloud initiatives for the Australian public sector』。エンジンはnew-team leadの印を付けた。基準のうち『具体的な名前』と『大きく後戻りしにくい』に当たる。",
+          "implication": "2025-12に公表された国防省とのエアギャップクラウド契約に続き、公共部門全体へソブリンクラウドの導入体制を広げる段階に入った可能性がある。ただし募集であって、新しい契約や事業の決定を示すものではない。求人は採用・決定ではない。",
+          "verdict": "announced",
+          "highlight": false,
+          "sourceLabel": "Google Careers（Alphabet 公式採用サイト）",
+          "sourceUrl": "https://www.google.com/about/careers/applications/jobs/results/114398246326936262-technical-program-director-sovereign-cloud-delivery",
+          "sourceDate": null,
+          "location": "Canberra ACT, Australia",
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
         {
           "id": 125,
           "runId": 39,
@@ -2447,6 +2505,18 @@
       "logo": "logos/nvidia.svg",
       "runs": [
         {
+          "id": 68,
+          "periodStart": "2026-11-24",
+          "periodEnd": "2026-12-24",
+          "engine": "last30days v4.4.0 会社モード",
+          "jobsOpen": 2021,
+          "jobsNew": null,
+          "patentsPublished": 180,
+          "patentsGranted": 91,
+          "summary": "シグナル1件（特許1・reference）。前回スキャン（2026-12-17）以降に見えたものから、複数の動画配信サービスにまたがって途中まで見た動画を集め、LLMで並べ替えて勧める出願US20260417011（2026-12-24公開、報道なし、ハイライト基準c弱）を抽出。求人ではDSX OSの展開職、AIサイバーセキュリティ政策のDirector、APAC施設統括（台北）などが新しく出たが、公表済み製品の範囲か既登録の動きと重なるため、新規の求人シグナルは0件。出典レポート：workspace/last30days-trial/nvidia-company-2026-12-24.md",
+          "caveats": "求人は発表ではなく、期間内の新規求人数は判定不能（null、自前スクリプトの実行は権限外）。特許は主に2025年6月出願の内容を映すもので、『報道なし』は今回の検索範囲での結果にすぎない。今回はMellanox名義が確認されず、その分の特許は件数に入っていない可能性がある。X不使用。"
+        },
+        {
           "id": 50,
           "periodStart": "2026-11-17",
           "periodEnd": "2026-12-17",
@@ -2496,6 +2566,23 @@
         }
       ],
       "signals": [
+        {
+          "id": 172,
+          "runId": 68,
+          "kind": "patent",
+          "title": "複数の動画配信サービスにまたがって途中まで見た動画を集め、LLMで並べ替えて勧める仕組み（ハイライト候補: c、弱）",
+          "detail": "AI-DRIVEN RECOMMENDATIONS AND ANALYTICS FOR PARTIALLY CONSUMED CONTENT（US20260417011）。複数の配信サービスや動画提供元から利用者の視聴履歴を集め、途中まで見た動画の情報を保存する。LLMで各動画に重みや指標の値を付けて勧め、配信元ごと・ジャンルごとの視聴時間などの分析も見せる。2025-06-20出願、CPC H04N21/4668・H04N21/44204、発明者はインド・プネ在住の4名。",
+          "implication": "配信事業者ではないNVIDIAが、配信サービスの垣根を越えた『続きを見る』の集約と視聴分析という、消費者向けの画面（テレビ用OS、SHIELD、車載インフォテインメントなど）の機能を権利として押さえている。出願の報道と、該当するNVIDIA製品は見つからなかった。権利の確保にとどまる可能性が高い。出願は製品化の決定ではない。",
+          "verdict": "reference",
+          "highlight": false,
+          "sourceLabel": "USPTO 特許出願公開",
+          "sourceUrl": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260417011",
+          "sourceDate": "2026-12-24",
+          "location": "出願人 NVIDIA Corporation（米国 カリフォルニア州 サンタクララ）、発明者はインド・プネ",
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
         {
           "id": 163,
           "runId": 50,
@@ -2831,6 +2918,18 @@
       "logo": null,
       "runs": [
         {
+          "id": 65,
+          "periodStart": "2026-11-24",
+          "periodEnd": "2026-12-24",
+          "engine": "last30days v4.4.0 会社モード",
+          "jobsOpen": 2000,
+          "jobsNew": null,
+          "patentsPublished": 283,
+          "patentsGranted": 175,
+          "summary": "シグナル1件（求人1・announced）。特許は公開283件・登録175件・米国初公開139件で、前回以降（12-24公開）の詳細6件はすべてNAND・DRAMの本業技術だった。プロセッサ寄りのタイトルのみの出願は本文が取れず判定不能。今回は求人ボードがMicronのものと紐付き、ダイジェスト40件を初めて読めた。新規シグナルはManassas Fab 6の装置系採用（2026-12-23）1件のみで、12-16に発表済みのApple提携拡大と一致するannounced評価。出典レポート：workspace/last30days-trial/micron-company-2026-12-24.md",
+          "caveats": "求人は発表ではなく、特許は約18か月前（主に2025年6月）の出願を映す。求人総数2,000はWorkdayの表示上限による下限値で、期間内の新規件数と前回以降の特許件数は取得できずnull。タイトルのみの特許約100件は判定不能（権限制約・画像PDF）。X不使用。"
+        },
+        {
           "id": 56,
           "periodStart": "2026-11-17",
           "periodEnd": "2026-12-17",
@@ -2880,6 +2979,23 @@
         }
       ],
       "signals": [
+        {
+          "id": 175,
+          "runId": 65,
+          "kind": "job",
+          "title": "Manassas Fab 6 で装置系の採用（Thin Films Fab Equipment Engineer / Equipment Maintenance Technician）",
+          "detail": "2026-12-23にManassas, VAのFab 6で、薄膜成膜装置の新卒エンジニア（JR121629、量産化を支える装置の信頼性担当）と装置保守技術者（JR121460）の求人が出た。前回以降の掲載で、既登録の一覧にない。",
+          "implication": "12-16に発表されたAppleとの提携拡大（米国初のLPDDR5X生産、10億ドル超の投資、約85億ドルの購入約束）について、現場の採用が始まった可能性を示す。発表内容の裏付けにとどまり、新しい事実ではない。求人は採用・決定ではない。",
+          "verdict": "announced",
+          "highlight": false,
+          "sourceLabel": "Micron Workday 求人 JR121629（関連 JR121460）",
+          "sourceUrl": "https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/New-College-Grad---Thin-Films-Fab-Equipment-Engineer_JR121629",
+          "sourceDate": "2026-12-23",
+          "location": "Manassas, VA（Fab 6）",
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
         {
           "id": 165,
           "runId": 56,
@@ -3130,6 +3246,18 @@
       "logo": "logos/broadcom.svg",
       "runs": [
         {
+          "id": 66,
+          "periodStart": "2026-11-24",
+          "periodEnd": "2026-12-24",
+          "engine": "last30days v4.4.0 会社モード",
+          "jobsOpen": 552,
+          "jobsNew": null,
+          "patentsPublished": 21,
+          "patentsGranted": 25,
+          "summary": "シグナル1件（特許1・reference）。期間内の米国特許はVMware LLCとAvago名義の合計で出願公開21件・登録25件・米国初公開15件、自社Workday求人ボードは552件だった。前回（2026-12-17）以降の新規として基準に届いたのは、パネル基板上のCuピラー平坦化トランジション層の出願US20260409147（2026-12-17公開、前回は索引未収録で判定不能だった分）だけで、公表済みの基板合弁（AST）やパネルレベルパッケージング合弁（XCIP）と方向が合うためreferenceとした。求人の新規シグナルは0件。出典レポート：workspace/last30days-trial/broadcom-company-2026-12-24.md",
+          "caveats": "求人は発表ではなく、特許は約18か月前の出願を映すため、製品化や事業化の決定を示さない。求人の期間内新規件数と12/17以降の登録件数は、自前スクリプト実行が権限制約で許可外のため判定不能（null）で、個別求人ページはJS描画で本文を取得できなかった。Avago名義はエンジン上「未検証」だが、Broadcomの主要出願人名義として合算した。X不使用。"
+        },
+        {
           "id": 54,
           "periodStart": "2026-11-17",
           "periodEnd": "2026-12-17",
@@ -3179,6 +3307,23 @@
         }
       ],
       "signals": [
+        {
+          "id": 174,
+          "runId": 66,
+          "kind": "patent",
+          "title": "Transition Layer on Substrate Panel（パネル基板上の Cu ピラー平坦化トランジション層）",
+          "detail": "Avago Technologies International Sales Pte. Limited名義の出願公開20260409147（2026-12-17公開、2025-08出願、優先日2025-06-17、CPC H10W90/701）。パッケージ基板の上層ビルドアップ層にCuピラーを成長させ、封止材で埋めて平坦化したトランジション層を設ける構造。名称は基板パネル単位での加工を前提にしている。",
+          "implication": "チップ設計会社のBroadcomが基板・パネル製造工程側の構造を開発していた可能性を示す。公表済みのAST（ToppanとのFC-BGA基板合弁）やXCIP（Powertechとのパネルレベルパッケージング合弁）と方向は合うが、この特許とそれらの拠点を結びつける証拠はない。出願自体の報道は見つからなかった。ハイライト候補: 該当なし。出願は製品化の決定ではない。",
+          "verdict": "reference",
+          "highlight": false,
+          "sourceLabel": "USPTO 出願公開 20260409147",
+          "sourceUrl": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260409147",
+          "sourceDate": "2026-12-17",
+          "location": "Singapore",
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
         {
           "id": 137,
           "runId": 41,
@@ -3310,6 +3455,18 @@
       "logo": "logos/anthropic.svg",
       "runs": [
         {
+          "id": 64,
+          "periodStart": "2026-11-24",
+          "periodEnd": "2026-12-24",
+          "engine": "last30days v4.4.0 会社モード",
+          "jobsOpen": 736,
+          "jobsNew": 239,
+          "patentsPublished": 1,
+          "patentsGranted": 1,
+          "summary": "シグナル1件（求人1・announced）。Greenhouseの求人736件（期間内掲載239件）と、Anthropic, PBC名義の米国特許（出願公開1件、登録1件）を走査した。新規シグナルは、掲載後に取り下げられたRobotics Security Researcherの求人で、自社で組み立てたロボットに触れており、既にBusiness Insiderなどが報じている（announced）。ライフサイエンス研究所、データセンター、物理警備の新しい求人は既登録の動きと同じなので新規にせず、登録特許US 12,817,861は発売済みのArtifactsに近い内容のため採用しなかった。出典レポート：workspace/last30days-trial/anthropic-company-2026-12-24.md",
+          "caveats": "求人は発表ではなく、特許は約18か月前の出願を映すことが多い。求人の本文を読めたのはdigestの40件と個別ページ9件だけで、前回以降の新規の精読範囲は限られる。X不使用。"
+        },
+        {
           "id": 53,
           "periodStart": "2026-11-17",
           "periodEnd": "2026-12-17",
@@ -3359,6 +3516,23 @@
         }
       ],
       "signals": [
+        {
+          "id": 171,
+          "runId": 64,
+          "kind": "job",
+          "title": "Platform Security Engineering - Robotics Security Researcher（自社でロボットを組み立てていることに触れた求人。掲載後に取り下げ）",
+          "detail": "2026-12-07頃に掲載され、Business Insiderの問い合わせの後に取り下げられたと報じられた求人。範囲は他社製のロボット基盤やアーム、in-house robot builds（自社で組み立てたロボット）、モデルの重みを載せうる搭載コンピュータ、接続機器で、その脆弱性調査と防御策の設計を行う。年収レンジはUSD 320k-405k。現在のGreenhouseボードには見当たらない。",
+          "implication": "他社製の機体を使っていた従来のロボット研究から進んで、自社でのハード開発やロボットへのモデル搭載を検討している可能性を示す。用途や規模は不明で、製品化が決まったことを示すものではない。求人は採用・決定ではない。",
+          "verdict": "announced",
+          "highlight": false,
+          "sourceLabel": "Business Insider Japan（削除された求人の報道）",
+          "sourceUrl": "https://www.businessinsider.jp/article/2612-anthropic-is-building-robots-in-house-deleted-job-posting-reveals/",
+          "sourceDate": "2026-12-07",
+          "location": "California, US",
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
         {
           "id": 161,
           "runId": 53,
@@ -3557,6 +3731,18 @@
       "notes": "AI注目株として追加（2026-11-23 本人希望）。",
       "logo": "logos/microsoft.svg",
       "runs": [
+        {
+          "id": 70,
+          "periodStart": "2026-11-24",
+          "periodEnd": "2026-12-24",
+          "engine": "last30days v4.4.0 会社モード",
+          "jobsOpen": 1988,
+          "jobsNew": null,
+          "patentsPublished": 269,
+          "patentsGranted": 181,
+          "summary": "新規シグナル0件。米国特許は公開出願269件・特許付与181件（米国初公開209件）を走査し、自社求人ボードは掲載1,988件のうち新しい順の170件を読んだ。前回（2026-12-17）以降の新規候補として、レーザーのパルスにデータを載せる装置2件（Project Silica系とみられる）、再エネから超電導ケーブルで受電するデータセンター電源、360度ヒンジ、Microsoft Frontier Companyの求人を検討したが、いずれも発表済みか既登録の動きの続きで、新規シグナルは0件とした。出典レポート：workspace/last30days-trial/microsoft-company-2026-12-24.md",
+          "caveats": "求人と特許は発表ではなく、特許は主に2025年3〜6月の出願を映す。求人ボードは掲載日を返さず部分読み取り（170/1,988件）のため、期間内新規件数は判定不能（null）で、全件走査は権限制約で実行できない。Redditは取得できず、Xは指示どおり不使用。"
+        },
         {
           "id": 51,
           "periodStart": "2026-11-17",

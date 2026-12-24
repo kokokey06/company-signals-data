@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T20:26:28+09:00",
+  "generatedAt": "2026-12-24T20:28:00+09:00",
   "moves": [
     {
       "id": 1,
@@ -48,8 +48,8 @@
       "sourceUrl": "https://www.europesays.com/france/117123/",
       "sourceDate": "2026-11-27",
       "status": "unconfirmed",
-      "statusNote": "2026-12-10の続報確認：2026-12-07にBernsteinが近い時期感（DRAM価格は12か月以内にピーク）で格下げしたが、KB Securities・Goldman Sachs・RBCは反対の見通しで、公式な裏付けも否定もないため unconfirmed のまま。次の検証点は2026-12-17のMicron決算。2026-12-17の続報確認：検証点のMicron決算は米2026-12-17引け後の発表予定で、本スキャン時点では未発表のため判定は据え置く。2026-12-17にWells FargoがMicronをEqual-Weightへ格下げし目標株価を1,400ドルから860ドルへ引き下げ、需給ピークをめぐる見方の対立は継続している。2026-12-16の+7.88%はAppleとの約85億ドルのメモリ契約発表（確定事実）が要因のため対象外とした。",
-      "statusUpdatedAt": "2026-12-17",
+      "statusNote": "2026-12-10の続報確認：2026-12-07にBernsteinが近い時期感（DRAM価格は12か月以内にピーク）で格下げしたが、KB Securities・Goldman Sachs・RBCは反対の見通しで、公式な裏付けも否定もないため unconfirmed のまま。次の検証点は2026-12-17のMicron決算。2026-12-17の続報確認：検証点のMicron決算は米2026-12-17引け後の発表予定で、本スキャン時点では未発表のため判定は据え置く。2026-12-17にWells FargoがMicronをEqual-Weightへ格下げし目標株価を1,400ドルから860ドルへ引き下げ、需給ピークをめぐる見方の対立は継続している。2026-12-16の+7.88%はAppleとの約85億ドルのメモリ契約発表（確定事実）が要因のため対象外とした。2026-12-24の続報確認：検証点だった2026-12-17引け後のMicron決算は売上高636.1億ドル・調整後EPS 39.93ドルと過去最高で予想を上回り、翌四半期ガイダンスも約680億ドルと強かったが、BNPの見通しは「2027年半ばに需給が均衡へ近づく」という先の時期の話で、今回の決算では裏付けも否定もされていない。決算を受けた2026-12-18の-6.22%は決算・ガイダンスという確定事実への反応のため新規記録の対象外とし、本件は unconfirmed のまま据え置く。",
+      "statusUpdatedAt": "2026-12-24",
       "linkedSignalId": null,
       "note": "要因はアナリストの将来需給見通し（推測）であり、Micron自身の公式発表ではない。下落は翌11-25も続いたと報じられた。グループBの値動き初回収集（スキャンB再実行、2026-11-30）で記録。"
     },
@@ -426,6 +426,57 @@
       "statusUpdatedAt": "2026-12-21",
       "linkedSignalId": null,
       "note": "終値507.18ドル（前日比+11.60%）。台帳id 24と同じ新華社報道が要因で、2日合計で約22%上昇。新しい輸出ライセンスや政策変更の発表はなく、米当局者は「変更なし」と述べたと報じられており、確定した事実ではない。グループA隔週スキャン（2026-12-21）で記録。"
+    },
+    {
+      "id": 26,
+      "companyId": 11,
+      "ticker": "NVDA",
+      "date": "2026-12-23",
+      "changePct": 4.36,
+      "headline": "NYTが関係者の話として「SpaceXは2027年にNVIDIAのチップを約2,500億ドル購入する見通し」と報じ（両社とも金額を確認しておらず未確認）、NVIDIA株が上昇したと報じられた",
+      "basis": "report",
+      "sourceLabel": "The Motley Fool（NYT報道を受けたNVIDIA株上昇の解説、2026-12-23）",
+      "sourceUrl": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/",
+      "sourceDate": "2026-12-23",
+      "status": "unconfirmed",
+      "statusNote": "",
+      "statusUpdatedAt": "2026-12-24",
+      "linkedSignalId": null,
+      "note": "終値140.81ドル。2,500億ドルという金額は匿名の関係者1人の話に基づく報道で、NVIDIA・SpaceX双方の確認はなく、正式な受注・契約の発表ではない。同日はAIチップ輸出法案への懸念後退も上昇要因に挙げられた。グループB隔週スキャン（2026-12-24）で記録。"
+    },
+    {
+      "id": 27,
+      "companyId": 14,
+      "ticker": "ANT",
+      "date": "2026-12-22",
+      "changePct": -7.17,
+      "headline": "著名投資家Michael Burry氏が有料SubstackのチャットでAnthropic株の空売りが「近づいている」と述べたと二次的に報じられ（本人確認・ポジション開示なし、未確認）、利益確定売りや半導体株安も重なってAnthropic株が下落したと報じられた",
+      "basis": "report",
+      "sourceLabel": "BasisPilot（Burry氏の空売り観測とANT株の下落の解説、2026-12-24ごろ）",
+      "sourceUrl": "https://basispilot.com/insights/us-stocks/anthropic-ant-stock-rebound-michael-burry-short-ai-bubble-debate",
+      "sourceDate": "2026-12-24",
+      "status": "unconfirmed",
+      "statusNote": "",
+      "statusUpdatedAt": "2026-12-24",
+      "linkedSignalId": null,
+      "note": "終値137.85ドル。前日2026-12-21も-4.24%下落し、2日で11.1%の下げとなった。Burry氏の発言はメディア経由の伝聞で、実際に空売りを建てたかは2026-12-22時点で確認されていない。単一の要因は特定されていないと報じられている。Anthropicは2026-12-10のコウ承認で今回のスキャンBから値動き収集対象に含めたもので、過去分の遡り記録はしていない。グループB隔週スキャン（2026-12-24）で記録。"
+    },
+    {
+      "id": 28,
+      "companyId": 14,
+      "ticker": "ANT",
+      "date": "2026-12-23",
+      "changePct": 10.92,
+      "headline": "JefferiesがAnthropicをトップピックとして買い推奨・目標株価165ドルを維持し、Citiも買い・185ドルを据え置くなどアナリストの強気見通しが相次ぎ、AI株全体の反発も重なってAnthropic株が急反発したと報じられた",
+      "basis": "analyst",
+      "sourceLabel": "Unbiased Headlines（アナリストの強気見通しとANT株反発の報道、2026-12-23）",
+      "sourceUrl": "https://unbiasedheadlines.com/article/anthropic-stock-closes-up-109-at-15291-recovering-from-two-day-11-slide",
+      "sourceDate": "2026-12-23",
+      "status": "unconfirmed",
+      "statusNote": "",
+      "statusUpdatedAt": "2026-12-24",
+      "linkedSignalId": null,
+      "note": "終値152.91ドル。2026-12-21のClaude Opus 5.6／Sonnet 5.6の発表（公式発表そのものは確定事実）を受けたアナリストの評価・目標株価という見通しが要因とされた分を記録する。台帳id 27の下落からの反発局面。グループB隔週スキャン（2026-12-24）で記録。"
     }
   ]
 }
