@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T20:28:00+09:00",
+  "generatedAt": "2026-12-28T20:26:25+09:00",
   "companies": [
     {
       "id": 1,
@@ -11,6 +11,18 @@
       "notes": "株価ウォッチ対象。last30days 会社モードの初回トライアル企業（2026-11-23）。",
       "logo": "logos/amd.svg",
       "runs": [
+        {
+          "id": 71,
+          "periodStart": "2026-11-28",
+          "periodEnd": "2026-12-28",
+          "engine": "last30days v4.4.0 会社モード",
+          "jobsOpen": null,
+          "jobsNew": null,
+          "patentsPublished": 30,
+          "patentsGranted": 41,
+          "summary": "新規シグナル1件（特許、reference）：1枚の露出画像からAIでHDR画像を作る方法の出願（ATI Technologies ULC名義）。求人はエンジンがcareers.amd.comを検出できずWebFetchも接続断で0件＝判定不能（2回連続）。既登録の20260386919は再登録せず。",
+          "caveats": "求人は判定不能（求人サイトに接続できず取得できなかった。全件走査は権限制約：自前スクリプト実行が許可外）。エンジン自体は正規形で許可で弾かれず正常終了。求人は発表ではなく、特許は出願時点の内容。X不使用。出典レポート：workspace/last30days-trial/amd-company-2026-12-28.md"
+        },
         {
           "id": 57,
           "periodStart": "2026-11-21",
@@ -73,6 +85,23 @@
         }
       ],
       "signals": [
+        {
+          "id": 176,
+          "runId": 71,
+          "kind": "patent",
+          "title": "1枚の露出画像からAIで疑似的な高・低露出画像を作りHDR合成する方法の特許出願（US 20260414982）",
+          "detail": "公開出願 20260414982「POWER- AND PERFORMANCE-EFFICIENT HDR CAPTURES WITHOUT GHOSTING ARTIFACTS」（2026-12-24公開、2025-06出願、ATI TECHNOLOGIES ULC）。通常の露出で撮った1枚をAIモデル（CNNエンコーダ1つとデコーダ2つ）に入れて明るい露出と暗い露出の画像を疑似的に作り合成してHDR画像にする。複数枚を撮らないので動く被写体のゴーストを避けつつ電力を抑えるとしている。この出願やAMDのAI HDR撮影機能の報道は見つからなかった。",
+          "implication": "AMDがカメラの画像処理（ISP）の中にAIによるHDR合成を入れることを検討していた可能性がある。RyzenノートPC向けカメラ用ISP（ISP4）やNPUを使う機能に結びつきうる。ただしISPはAMDのSoCの一部で「らしくない」とまでは言えず、製品というより機能の話である。出願は製品化の決定ではない。",
+          "verdict": "reference",
+          "highlight": false,
+          "sourceLabel": "USPTO 公開特許出願 20260414982（ATI TECHNOLOGIES ULC）",
+          "sourceUrl": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260414982",
+          "sourceDate": "2026-12-24公開",
+          "location": "カナダ・オンタリオ州マーカム",
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
         {
           "id": 145,
           "runId": 49,
@@ -408,6 +437,18 @@
       "logo": null,
       "runs": [
         {
+          "id": 72,
+          "periodStart": "2026-11-28",
+          "periodEnd": "2026-12-28",
+          "engine": "last30days v4.4.0 会社モード",
+          "jobsOpen": null,
+          "jobsNew": null,
+          "patentsPublished": 70,
+          "patentsGranted": 44,
+          "summary": "新規シグナル1件（特許、medium）：ゲノム編集した生物の変異株データから狙った形質を出す遺伝子を機械学習で予測する出願。求人はエンジンが対応ボードを検出できずNTT Research採用ページもWebFetchで接続切断し本文0件＝判定不能。既登録の20260393842等は再登録せず。",
+          "caveats": "求人は判定不能（権限制約：自前スクリプト実行が許可外）：エンジンが対応ボードを検出できず、NTT Research採用ページもWebFetchで接続切断。エンジン自体は正規形で許可で弾かれず正常終了。特許は出願時点の内容。X不使用。出典レポート：workspace/last30days-trial/ntt-company-2026-12-28.md"
+        },
+        {
           "id": 58,
           "periodStart": "2026-11-21",
           "periodEnd": "2026-12-21",
@@ -469,6 +510,23 @@
         }
       ],
       "signals": [
+        {
+          "id": 177,
+          "runId": 72,
+          "kind": "patent",
+          "title": "ゲノム編集した生物の変異株データから、狙った形質を出す遺伝子を機械学習で予測する特許出願（US 20260415547）",
+          "detail": "出願公開 US20260415547「CHARACTER CHANGE PREDICTION SYSTEM」（2026-12-24公開、2023-02-08出願、NTT, Inc.）。生物の遺伝子を1つずつゲノム編集して変異株を多数作り、決まった環境で育てて形質の変化を測り、その結果で機械学習の予測モデルを作り、望む形質の変化を入力すると候補遺伝子を出す。CPCはG16B（バイオインフォマティクス）。NTTは2023-02にリージョナルフィッシュと藻類のゲノム編集でCO2吸収を高める候補遺伝子を選ぶ手法を発表済みだが、機械学習の予測モデルの記述やこの出願の報道は見つからなかった。",
+          "implication": "通信会社の本業から遠い、生物の品種改良を計算で速める仕組みにNTTが取り組んでいたことを示しうる。藻類や魚の品種改良を進める合弁会社NTTグリーン＆フードの事業の土台になりうる。ハイライト基準3（本業から外れた特許で具体的なカテゴリが浮かぶ）に近い。出願は製品化の決定ではない。",
+          "verdict": "medium",
+          "highlight": false,
+          "sourceLabel": "USPTO公開出願 US20260415547",
+          "sourceUrl": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260415547",
+          "sourceDate": "2026-12-24公開",
+          "location": null,
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
         {
           "id": 152,
           "runId": 48,
@@ -685,6 +743,18 @@
       "logo": "logos/rakuten.svg",
       "runs": [
         {
+          "id": 73,
+          "periodStart": "2026-11-28",
+          "periodEnd": "2026-12-28",
+          "engine": "last30days v4.4.0 会社モード",
+          "jobsOpen": null,
+          "jobsNew": null,
+          "patentsPublished": 24,
+          "patentsGranted": 12,
+          "summary": "新規シグナル3件（求人1・特許2）：政府助成金プロジェクト関連求人のまとまり（RMI、medium。新規求人2件＋既登録1件）、地上の目印写真と上空地図画像から対象物の向きを推定する特許（medium）、上り3MHz・下り広帯域の非対称帯域を端末が申告する特許（reference）。求人はWorkday 52件中20件のタイトルだけ確認し残りは判定不能。",
+          "caveats": "求人は判定不能（権限制約：自前スクリプト実行が許可外）：ボード自動検出できず、楽天モバイルWorkday指定でも52件中20件のタイトルだけ（本文0件、残り32件未走査）。エンジン自体は正規形で許可で弾かれず正常終了。特許は出願時点の検討内容。出典レポート：workspace/last30days-trial/rakuten-company-2026-12-28.md"
+        },
+        {
           "id": 59,
           "periodStart": "2026-11-21",
           "periodEnd": "2026-12-21",
@@ -747,6 +817,57 @@
       ],
       "signals": [
         {
+          "id": 178,
+          "runId": 73,
+          "kind": "job",
+          "title": "楽天モバイル：政府助成金プロジェクト関連の求人のまとまり（RMIイノベーションプログラム開発事業部、新規2件）",
+          "detail": "楽天モバイルのRMIイノベーションプログラム開発事業部で、政府助成金と公的資金を扱う職種が並ぶ。Government Grants & Public Finance（_1034753）と、政府助成金プロジェクト：テクニカルプロジェクトマネージャー（_1035109）が新規で、既登録のProject Administration Manager（_1034752）と同じまとまり。転載サイトの同種求人には総務省・経済産業省や政府系金融機関との折衝、RAN/OSS/Cloud/AI/APNにまたがる技術要件の取りまとめ、「6G商用化に向けての技術支援」とある。同事業部の統括者はNEDO資料でOpen RANを使ったNTN・AI・クラウドの研究開発を主導と紹介されている。求人そのものの報道は見つからなかった。",
+          "implication": "楽天モバイルが政府資金を使う研究開発（6G・NTN／衛星）の受け皿となる体制を専任部署で厚くしているように読める。Rakuten ASTが総務省J-LEO事業で最大1,480億円の交付を受ける予定という報道と方向は合うが、この求人がその事業向けかは文面からは確認できない。求人は採用・事業の決定ではない。",
+          "verdict": "medium",
+          "highlight": false,
+          "sourceLabel": "楽天モバイル Workday 求人：Government Grants & Public Finance（RMI、_1034753）",
+          "sourceUrl": "https://rakuten.wd1.myworkdayjobs.com/RakutenMobile/job/Rakuten-Crimson-House/---RMI--_1034753",
+          "sourceDate": "掲載日取得できず",
+          "location": "東京・二子玉川（Rakuten Crimson House）",
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
+        {
+          "id": 179,
+          "runId": 73,
+          "kind": "patent",
+          "title": "地上の目印の写真と上空からの地図画像から、対象物の向きを推定する特許出願（US 20260415049）",
+          "detail": "出願公開 US20260415049「ORIENTATION ESTIMATION SYSTEM」（2026-12-24公開、2023-08出願・最先優先日2023-03、Rakuten Group, Inc.）。対象物の位置から見た方向にある地物を写した画像と、上空から地表を撮影した地図画像から対象物の位置を起点に切り出した画像と位置情報を学習済みモデルに入れて、対象物の向きを推定する。この出願の報道や合致する製品の発表は見つからなかった。",
+          "implication": "磁気コンパスが当てにならない場所でもカメラ画像と航空写真・衛星画像だけで機器の向きを決められる設計に読める。ドローンや配送ロボットの自己位置推定、ARの道案内などが考えられるが、出願の文面は用途を特定していない。EC・金融・モバイルの本業からはやや外れる画像測位の領域である。出願は製品化の決定ではない。",
+          "verdict": "medium",
+          "highlight": false,
+          "sourceLabel": "USPTO公開出願 US20260415049",
+          "sourceUrl": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260415049",
+          "sourceDate": "2026-12-24公開",
+          "location": null,
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
+        {
+          "id": 180,
+          "runId": 73,
+          "kind": "patent",
+          "title": "上り3MHz・下りはそれより広い非対称な帯域の組み合わせを端末が申告する仕組みの特許出願（US 20260417150）",
+          "detail": "出願公開 US20260417150「ENHANCEMENT ON ASYMMETRIC BANDWIDTH CONFIGURATION IN 5G」（2026-12-24公開、2024-08出願・最先優先日2024-04、RAKUTEN MOBILE, INC.）。端末がUE Capability Informationの中で、上り帯域3MHz・下り帯域はそれより広いという非対称の組み合わせを申告できるようにする。非対称構成を扱った報道は見つからなかった。",
+          "implication": "楽天モバイルのプラチナバンド（700MHz帯、3MHz×2）は上りも下りも3MHzと狭い。この狭い上りを残したまま下りだけを広げて使う運用を想定した仕様の提案と読める。狭い帯域を補う技術で本業の中の話である。出願は製品化の決定ではない。",
+          "verdict": "reference",
+          "highlight": false,
+          "sourceLabel": "USPTO公開出願 US20260417150",
+          "sourceUrl": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260417150",
+          "sourceDate": "2026-12-24公開",
+          "location": null,
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
+        {
           "id": 9,
           "runId": 2,
           "kind": "patent",
@@ -791,6 +912,18 @@
       "notes": "株価ウォッチ対象。",
       "logo": "logos/amazon.svg",
       "runs": [
+        {
+          "id": 74,
+          "periodStart": "2026-11-28",
+          "periodEnd": "2026-12-28",
+          "engine": "last30days v4.4.0 会社モード",
+          "jobsOpen": 10000,
+          "jobsNew": 5609,
+          "patentsPublished": 10,
+          "patentsGranted": 130,
+          "summary": "新規シグナル2件（いずれも特許）：電池セルを多特性で並べ替えてばらつきの小さい電池パックを組む方法（medium）、生成AIモデルの内部特徴をスパースオートエンコーダで読み不適切な出力を推論中に抑える仕組み（reference）。求人の新規は0件。特許は米国初公開107件のうち本文12件を精査。既登録のFauna・プロジェクター特許等は再登録せず。",
+          "caveats": "判定不能（権限制約：自前スクリプト実行が許可外）：求人の期間内全件キーワード走査はできず、エンジンが読んだ7,000行と本文40件の範囲。特許も米国初公開107件のうち本文12件・タイトル30件で残りは未確認。エンジン自体は正規形で許可で弾かれず正常終了。求人は発表ではなく、特許は出願時点の内容。X不使用。出典レポート：workspace/last30days-trial/amazon-company-2026-12-28.md"
+        },
         {
           "id": 60,
           "periodStart": "2026-11-21",
@@ -853,6 +986,40 @@
         }
       ],
       "signals": [
+        {
+          "id": 181,
+          "runId": 74,
+          "kind": "patent",
+          "title": "電池セルを多くの特性で並べ替えてグループ分けし、ばらつきの小さい電池パックを組む方法の特許出願（US 20260413399）",
+          "detail": "出願公開 US20260413399「SORTING BATTERY CELLS USING DIMENSIONALITY REDUCTION」（2026-12-24公開、2025-06出願、Amazon Technologies, Inc.）。セルごとに複数の特性を測り、整数に正規化してヒルベルト曲線に写像して並べてグループ分けする、または多次元空間に投影してクラスタリングし、揃えたセルで電池パックを組んでパック内のばらつきを減らす。この出願や、Amazonが電池パックを社内で設計・製造しているという報道は見つからなかった。",
+          "implication": "Amazonが電池パックを買うだけでなく、セルの選別とパックの組み立てまで自分で設計・管理しようとしている可能性がある。対象はPrime Airのドローン、配送車両、倉庫ロボット、Faunaの家庭用ロボットなどが候補だが、出願からは用途を特定できない。電池パックの製造工程に入るのはEC・AWSの本業からは離れる。出願は製品化の決定ではない。",
+          "verdict": "medium",
+          "highlight": false,
+          "sourceLabel": "USPTO公開出願 US20260413399",
+          "sourceUrl": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260413399",
+          "sourceDate": "2026-12-24公開",
+          "location": null,
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
+        {
+          "id": 182,
+          "runId": 74,
+          "kind": "patent",
+          "title": "生成AIモデルの内部特徴をスパースオートエンコーダで読み、不適切な出力を推論中に抑える仕組みの特許出願（US 20260414308）",
+          "detail": "出願公開 US20260414308「MODEL INTRINSIC GUARDRAILS FOR GENERATIVE ARTIFICIAL INTELLIGENCE」（2026-12-24公開、2025-06出願、Amazon Technologies, Inc.）。生成AIモデルの残差ストリームをスパースオートエンコーダ（SAE）で人が解釈できる特徴に変換し、不適切なコンテンツにあたる特徴が推論中にしきい値を超えたら残差ストリームを抑えるか内容を置き換える。Bedrock Guardrailsの公式説明は外からの検査方式で、SAEや内部特徴には触れていない。この出願の報道は見つからなかった。",
+          "implication": "Amazonがモデルの内部状態を使う「解釈可能性ベース」のガードレールを2025年半ばに検討していたことを示す。自社モデル（Nova等）やBedrockの新しい安全機能につながる可能性があるが、AWSの生成AI事業の範囲内である。出願は製品化の決定ではない。",
+          "verdict": "reference",
+          "highlight": false,
+          "sourceLabel": "USPTO公開出願 US20260414308",
+          "sourceUrl": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260414308",
+          "sourceDate": "2026-12-24公開",
+          "location": null,
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
         {
           "id": 166,
           "runId": 60,
@@ -1103,6 +1270,18 @@
       "logo": "logos/spacex.svg",
       "runs": [
         {
+          "id": 75,
+          "periodStart": "2026-11-28",
+          "periodEnd": "2026-12-28",
+          "engine": "last30days v4.4.0 会社モード",
+          "jobsOpen": 3616,
+          "jobsNew": 1220,
+          "patentsPublished": 0,
+          "patentsGranted": 5,
+          "summary": "新規シグナル2件（いずれも求人、announced）：BastropのSupercompute技術アカウントマネージャー（外部顧客向けGPU/CPUクラスター）、Starbaseのデータセンター向け光ファイバー技術者。特許は米国初公開2件とも本業でシグナルなし。既登録のX Money等は再登録せず。",
+          "caveats": "判定不能（権限制約：自前スクリプト実行が許可外）：求人の全件走査はできず本文40件の範囲。特許の既公開出願の登録3件の個別番号・タイトルは確認できず判定不能。エンジン自体は正規形で許可で弾かれず正常終了（求人レーンは2回目で取得）。求人は発表ではない。X不使用。出典レポート：workspace/last30days-trial/spacex-company-2026-12-28.md"
+        },
+        {
           "id": 61,
           "periodStart": "2026-11-21",
           "periodEnd": "2026-12-21",
@@ -1164,6 +1343,40 @@
         }
       ],
       "signals": [
+        {
+          "id": 183,
+          "runId": 75,
+          "kind": "job",
+          "title": "Bastropの「Supercompute」技術アカウントマネージャーを募集（外部顧客向けGPU/CPUクラスター）",
+          "detail": "Sr. Technical Account Manager (Supercompute)（2026-12-18掲載、バストロップ）。部署はStarlink - Global Operationsで、本文は所属チームを「terrestrial compute infrastructure team」と呼び、顧客の重い処理のために高性能なGPU/CPUクラスターを提供するとしている。名前付きチーム「supercompute」は4件・全件期間内新規。Colossusの計算資源をAnthropic・Google等に貸す契約やテキサスでの地上データセンター計画は報道済みだが、Bastropに地上のGPU拠点があると確認できる報道は見つからなかった。",
+          "implication": "ロケット・衛星の会社が地上の計算資源を外部顧客に貸すクラウド型事業について、顧客対応の専門職を置き始めたと読める。xAI系ではなくStarlinkの運用部門に置かれ勤務地がMemphisではなくBastropである点から、Colossus以外の拠点でも計算資源を貸す体制を作っている可能性があるが、求人に書かれているわけではない。求人は採用・決定ではない。",
+          "verdict": "announced",
+          "highlight": false,
+          "sourceLabel": "SpaceX求人（Greenhouse）：Sr. Technical Account Manager (Supercompute)",
+          "sourceUrl": "https://boards.greenhouse.io/spacex/jobs/8980069002?gh_jid=8980069002",
+          "sourceDate": "2026-12-18掲載",
+          "location": "米国テキサス州バストロップ",
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
+        {
+          "id": 184,
+          "runId": 75,
+          "kind": "job",
+          "title": "Starbaseのデータセンター向け光ファイバー技術者を募集（data centersチーム4件）",
+          "detail": "Sr. Fiber Engineer, Data Centers（2026-12-23掲載、Starbase）。部署はInformation Technology - Network Infrastructure。名前付きチーム「data centers」は4件・うち3件が期間内新規。Starbaseの約240億ドル規模のデータセンターとガス発電所の計画は報道済みだが、光ファイバー技術者の採用そのものを報じた記事は見つからなかった。既登録のデータセンター法務（8975371002）と同じ流れにある。",
+          "implication": "Starbaseのデータセンターが計画や許可の段階から、建物内の光ファイバー配線の設計に人を当てる段階へ進んでいると読める。求人は採用・決定ではない。",
+          "verdict": "announced",
+          "highlight": false,
+          "sourceLabel": "SpaceX求人（Greenhouse）：Sr. Fiber Engineer, Data Centers",
+          "sourceUrl": "https://boards.greenhouse.io/spacex/jobs/8999009002?gh_jid=8999009002",
+          "sourceDate": "2026-12-23掲載",
+          "location": "米国テキサス州Starbase",
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
         {
           "id": 167,
           "runId": 61,
@@ -1533,6 +1746,18 @@
       "logo": "logos/tesla.svg",
       "runs": [
         {
+          "id": 76,
+          "periodStart": "2026-11-28",
+          "periodEnd": "2026-12-28",
+          "engine": "last30days v4.4.0 会社モード",
+          "jobsOpen": null,
+          "jobsNew": null,
+          "patentsPublished": 19,
+          "patentsGranted": 10,
+          "summary": "新規シグナル2件（いずれも特許）：ロボット用縦型バッテリー筐体を骨格にする出願（announced、Optimusの公表済み構成）、二重の自動運転コンピュータの調停・安全退避・カメラ曇り対策・冗長ブレーキの同一ファミリー出願4件（reference）。米国初公開13件を精査。既登録の立ハゼ屋根特許等は再登録せず。求人は5回連続で判定不能。",
+          "caveats": "求人は判定不能（権限制約：自前スクリプト実行が許可外。公式サイトHTTP 403）：エンジンが求人明細を出せず、WebFetchでもtesla.com/careers/searchが403。判定不能は5回連続で、権限があっても公式サイト自体が拒否する状態。特許は出願時点の内容。X不使用。出典レポート：workspace/last30days-trial/tesla-company-2026-12-28.md"
+        },
+        {
           "id": 62,
           "periodStart": "2026-11-21",
           "periodEnd": "2026-12-21",
@@ -1594,6 +1819,40 @@
         }
       ],
       "signals": [
+        {
+          "id": 185,
+          "runId": 76,
+          "kind": "patent",
+          "title": "ロボット用縦型バッテリー筐体を骨格にする特許出願（US 20260402895）",
+          "detail": "出願公開 US20260402895「VERTICAL ENERGY STORAGE DEVICE ENCLOSURE AND SYSTEMS THEREOF FOR A ROBOT」（2026-12-17公開、2023-09出願・最先優先日2022-09、Tesla, Inc.）。ロボット用の縦型バッテリー筐体で、ケースは収納部と骨盤・腕・首の取付点を持ち、ロボットの各系統が筐体に直接取り付き、コンピュータとバッテリーの間にできるダクトが両方を冷やす主な経路になる。この出願の報道は見つからなかったが、Optimusのバッテリーが胴体にあることは報道で知られている。",
+          "implication": "人型ロボットの胴体のバッテリーパックを構造部材として使い、骨盤・腕・首を直接つなぐ設計を示す。Optimusの胴体にバッテリーを置く構成は2022年のAI Day以降公表済みで、この出願はその設計を2022年時点で権利化しようとしていたことを示すにとどまる。出願は製品化の決定ではない。",
+          "verdict": "announced",
+          "highlight": false,
+          "sourceLabel": "USPTO公開出願 US20260402895",
+          "sourceUrl": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260402895",
+          "sourceDate": "2026-12-17公開",
+          "location": null,
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
+        {
+          "id": 186,
+          "runId": 76,
+          "kind": "patent",
+          "title": "二重の自動運転コンピュータの調停・安全退避・カメラ曇り対策・冗長ブレーキの同一ファミリー特許出願4件（US 20260413758ほか）",
+          "detail": "出願4件の公開（最先優先日はすべて2025-06-20で同一ファミリーとして1シグナル）。20260413758は2系統の自動運転コンピュータの健全性信号を調停回路が比べてどちらが軌道を制御するか選ぶ構成、20260413743は選ばれた系統が不調になったとき安全サブシステムが事前計算した軌道か固定の安全退避手順で安全な状態にする構成、20260413768は車両または人型ロボットのカメラ視野の曇りを熱センサーで検知し自己発熱・送風で取る方法、20260411227は主・副2系統のブレーキ制御と監視器が指令の妥当性を調停するbrake-by-wire。3件の報道は見つからなかったが、同じ系統のbrake-by-wire登録（12815139）は報道済みで、Teslaは2系統の計算機による安全停止を公表している。",
+          "implication": "冗長な計算機、フェイルオーバー時の安全退避、カメラの曇り対策、冗長ブレーキが同じ優先日にまとめて出願されており、運転者のいない車両（Cybercab）向けに安全系をまとめて固めていた可能性がある。20260413768が車両と人型ロボットを同じ「ego」として扱う点は、FSDとOptimusで基盤を共通にしている様子を映していると読める。出願は製品化の決定ではない。",
+          "verdict": "reference",
+          "highlight": false,
+          "sourceLabel": "USPTO公開出願 US20260413758（ほか20260413743、20260413768、20260411227）",
+          "sourceUrl": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260413758",
+          "sourceDate": "2026-12-24公開",
+          "location": null,
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
         {
           "id": 169,
           "runId": 62,
@@ -1674,6 +1933,18 @@
       "logo": "logos/apple.svg",
       "runs": [
         {
+          "id": 77,
+          "periodStart": "2026-11-28",
+          "periodEnd": "2026-12-28",
+          "engine": "last30days v4.4.0 会社モード",
+          "jobsOpen": 6779,
+          "jobsNew": 579,
+          "patentsPublished": 266,
+          "patentsGranted": 209,
+          "summary": "新規シグナル7件（求人5・特許2）：Apple Ads求人28件の集中（medium、基盤のストリーミング化とハイデラバード・上海増員）、Alibaba Cloud上の機械学習基盤を担う上海の職（medium）、衛星通信を含むWireless Technologies & Ecosystems増員（reference）、日本・韓国のMedia Services決済リード（reference）、金融商品部門の幹部採用2件（announced）、壁の紙地図を認識してXRで拡張する特許（medium）、微小超音波トランスデューサアレイの登録特許2件（reference）。前回は全レーン判定不能だったが今回は取得できた。既登録のServices Special Projects等は再登録せず。",
+          "caveats": "判定不能（権限制約：自前スクリプト実行が許可外）：求人ボードの全件走査はできずエンジンが読んだ1,700行の範囲。特許も米国初公開201件のうち本文12件・タイトル30件で残り159件は判定不能。特許件数はImagination Technologies名義を含む上限値。エンジン自体は正規形で許可で弾かれず正常終了。求人は発表ではなく、特許は出願時点の内容。X不使用。出典レポート：workspace/last30days-trial/apple-company-2026-12-28.md"
+        },
+        {
           "id": 63,
           "periodStart": "2026-11-21",
           "periodEnd": "2026-12-21",
@@ -1735,6 +2006,125 @@
         }
       ],
       "signals": [
+        {
+          "id": 187,
+          "runId": 77,
+          "kind": "job",
+          "title": "Apple Adsの求人の集中（28件・うち新規20件）：配信基盤のストリーミング化とハイデラバード・上海の増員",
+          "detail": "ボードのNamed teamsでapple adsは28件・新規20件で最大。代表例：Software Engineer — Search & Indexing Platform, Apple Ads（ハイデラバード、2026-12-24掲載、本文はバッチ型からストリーミング型のニアリアルタイム・インデックスへの移行と毎秒数万リクエスト規模を記載）、Revenue Strategy Lead, Apple Ads（上海、2026-12-22）、Data Scientist, Ad Platforms（上海、2026-12-28）、Engineering Manager, Apple Ads（ハイデラバード、2026-12-21）など。App Store検索広告枠の追加やMaps広告は発表・報道済みだが、ストリーミング型インデックスへの移行とハイデラバード・上海での増員についての報道は見つからなかった。既登録のApple Adsの塊（200696478、200698070）とは別の求人群として記録する。",
+          "implication": "広告枠を増やすための配信基盤の作り直しと、中国・インドでの広告の収益化・開発体制の強化を示唆する。求人は採用・決定ではない。",
+          "verdict": "medium",
+          "highlight": false,
+          "sourceLabel": "Apple Jobs：Software Engineer — Search & Indexing Platform, Apple Ads（ほか）",
+          "sourceUrl": "https://jobs.apple.com/en-us/details/200692400/software-engineer-search-indexing-platform-apple-ads",
+          "sourceDate": "2026-12-24掲載（塊は2026-12-21〜12-28）",
+          "location": "インド・ハイデラバード／中国・上海／米国クパチーノ",
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
+        {
+          "id": 188,
+          "runId": 77,
+          "kind": "job",
+          "title": "Alibaba Cloud上の機械学習基盤を担う職を上海で募集（IS&T Ai & Data Platforms）",
+          "detail": "Engineering Program Manager - Applied Machine Learning, IS&T Ai & Data Platforms（2026-12-23掲載、上海）。本文は「driving our machine learning platforms on Alibaba Cloud (Alicloud)」と書き、不正防止のプログラムをData Scienceチームと進める職。同じ上海の同部門ではビッグデータ基盤の運用マネージャ（200700712）とETL基盤の技術者（200700715）も同時期に募集している。AppleとAlibabaのApple Intelligence（中国版）での協業は報道ありだが、Alibaba Cloud上の社内機械学習・不正防止基盤についての報道は見つからなかった。",
+          "implication": "中国でのデータ処理と不正対策を、現地のクラウド上の機械学習基盤で回す体制を強めていることを示唆する。Appleが社内の機械学習基盤を他社のクラウドで動かすのは珍しい。求人は採用・決定ではない。",
+          "verdict": "medium",
+          "highlight": false,
+          "sourceLabel": "Apple Jobs：Engineering Program Manager - Applied Machine Learning, IS&T Ai & Data Platforms",
+          "sourceUrl": "https://jobs.apple.com/en-us/details/200700708/engineering-program-manager-applied-machine-learning-is-t-ai-data-platforms",
+          "sourceDate": "2026-12-23掲載",
+          "location": "中国・上海",
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
+        {
+          "id": 189,
+          "runId": 77,
+          "kind": "job",
+          "title": "Wireless Technologies & Ecosystemsチームの増員（11件・うち新規10件）と衛星通信への重点",
+          "detail": "Wireless Software Development Engineer, Wireless Technologies & Ecosystems（2026-12-23掲載）。本文は「expertise in wireless systems, with an emphasis on cellular and satellite」と書いている。同チームでは標準化を担当するSenior Wireless Standard Engineer（200702839）やWi-Fi Aware／NAN／AWDLを担当する職（200702834）も同時期に募集。5G NTNやMaps via satelliteなどの開発はBloomberg系の報道で伝えられている。",
+          "implication": "衛星通信機能をiPhone／Watchで広げる開発が続いていることを示唆する、報道済み方向性の裏づけ。求人は採用・決定ではない。",
+          "verdict": "reference",
+          "highlight": false,
+          "sourceLabel": "Apple Jobs：Wireless Software Development Engineer, Wireless Technologies & Ecosystems",
+          "sourceUrl": "https://jobs.apple.com/en-us/details/200702844/wireless-software-development-engineer-wireless-technologies-ecosystems",
+          "sourceDate": "2026-12-23掲載",
+          "location": "米国カリフォルニア州クパチーノ",
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
+        {
+          "id": 190,
+          "runId": 77,
+          "kind": "job",
+          "title": "日本・韓国のApple Media Services決済リードを募集",
+          "detail": "Apple Media Services Payments Lead, Japan and South Korea（東京・港区）。本文は「develop a future-proof payment strategy」「lead complex negotiations with payment and content partners」と書き、Apple Pay & Walletチームとの連携も明記している。日本のスマホ新法（MSCA）対応（代替決済の容認、手数料引き下げ）はAppleが2025-12-17に発表済みだが、この職そのものについての報道は見つからなかった。",
+          "implication": "日本のスマホ新法施行後の代替決済環境の中で、サービス課金の決済手段と利用者獲得を立て直す動きと読める。求人は採用・決定ではない。",
+          "verdict": "reference",
+          "highlight": false,
+          "sourceLabel": "Apple Jobs：Apple Media Services Payments Lead, Japan and South Korea",
+          "sourceUrl": "https://jobs.apple.com/en-us/details/200702691/apple-media-services-payments-lead-japan-and-south-korea",
+          "sourceDate": "2026-12取得（掲載日表示なし）",
+          "location": "東京・港区",
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
+        {
+          "id": 191,
+          "runId": 77,
+          "kind": "job",
+          "title": "金融商品部門の幹部採用2件（Apple Card／Apple Cash／Savingsの統括とApple Payの戦略責任者）",
+          "detail": "Director, Financial Products（2026-12-23掲載、クパチーノ）はApple Card／Apple Cash／Savingsの戦略と製品を統括する幹部職。Head of Strategy - Apple Pay Financial Products & Growth Programs（2026-12-18掲載）は新たな成長機会と事業計画を担う。Apple Cardの発行会社がGoldman SachsからJPMorgan Chaseに移ることは2026-01-07に発表済み（約24か月後に完了予定）。",
+          "implication": "カード発行会社の移行期に、金融商品の体制を整え直していると読める、公表済み移行の続報。求人は採用・決定ではない。",
+          "verdict": "announced",
+          "highlight": false,
+          "sourceLabel": "Apple Jobs：Director, Financial Products（ほか1件）",
+          "sourceUrl": "https://jobs.apple.com/en-us/details/200702365/director-financial-products",
+          "sourceDate": "2026-12-23掲載（ほか2026-12-18）",
+          "location": "米国カリフォルニア州クパチーノ",
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
+        {
+          "id": 192,
+          "runId": 77,
+          "kind": "patent",
+          "title": "壁の紙地図を認識してXRで拡張する特許出願（US 20260415201）",
+          "detail": "出願公開 US20260415201「PHYSICAL MAP GEOLOCATING AND VIRTUAL AUGMENTATION」（2026-12-24公開、最先優先日2025-04、Apple Inc.）。頭部装着型デバイスが壁の地図・観光地図・路線図・地球儀などの現実の地図を画像から認識し描かれた地理範囲を特定したうえで、関心地点、過去に訪れた場所や経路、これからの経路などを重ねて表示し地図を操作できるようにする。現実の紙地図を認識して拡張するこの出願や、それに当たる製品・リークの報道は見つからなかった。",
+          "implication": "Vision Proまたは将来のメガネ型デバイスで、Apple Mapsの情報を物理的な地図に重ねる機能を検討していたことを示唆する。出願は製品化の決定ではない。",
+          "verdict": "medium",
+          "highlight": false,
+          "sourceLabel": "USPTO公開出願 US20260415201",
+          "sourceUrl": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260415201",
+          "sourceDate": "2026-12-24公開",
+          "location": null,
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
+        {
+          "id": 193,
+          "runId": 77,
+          "kind": "patent",
+          "title": "微小な超音波トランスデューサ（PMUT）アレイの登録特許2件（US 12828461／12836038）",
+          "detail": "登録特許 US12828461（2026-12-15公開）は圧電型の微小な超音波トランスデューサの膜にパターン加工を施し共振周波数を保ちながら温度変化による応力を逃がすもので、CPCにG06F3/013（目の動きによる入力）を含む。US12836038（2026-12-22公開）は圧電トランスデューサのアレイを自己発振するペースメーカー用の圧電素子で共振周波数に合わせて駆動する回路。2件は別ファミリーで、今回の2件そのものの報道と該当製品は見つからなかった。Appleには超音波でメガネ型デバイスの視線・位置を追跡する既存の登録特許がある。",
+          "implication": "超音波による視線追跡や位置検出をヘッドセットやメガネで使う研究が続いていることを示唆する。Appleの出荷製品に超音波センサーアレイはなく本業の作り込みとしてはらしくない面があるが、研究系の要素技術で製品像まではつながらない。出願・登録は製品化の決定ではない。",
+          "verdict": "reference",
+          "highlight": false,
+          "sourceLabel": "USPTO登録特許 US12828461（ほかUS12836038）",
+          "sourceUrl": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12828461",
+          "sourceDate": "2026-12-15公開（ほか2026-12-22）",
+          "location": null,
+          "starred": false,
+          "reviewed": false,
+          "userNote": ""
+        },
         {
           "id": 153,
           "runId": 45,
